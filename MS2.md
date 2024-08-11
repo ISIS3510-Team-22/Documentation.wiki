@@ -1,4 +1,8 @@
 # Selected problems
+* Los Andes Parking App
+* Campus interactive map application
+* Clothes in Bogota (Reuse)
+* Exchange Bliss: Simplifying the Journey
 
 # Interviews
 
