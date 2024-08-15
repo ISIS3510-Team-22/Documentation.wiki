@@ -23,10 +23,10 @@
 ### Interview 1 | Santiago Ayala
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1|||||
-|2|||||
-|3|||||
-|4|||||
+|1|Students need a visa for the exchange|They may be confused as to which visa to apply and which documents they need|Due to the lack of information, in addition to the various visa types and country specific requirements|Student who wants to do an exchange in a country like Japan where information about it is limited|
+|2|Student wants to talk with other students in his exchange country|They are lonely and sad trying to get a secure connection in the country|Its the first days of the exchange and they haven't meet many people in addition to being in a foreign environment|Student doing an exchange to a place they have never visited before|
+|3|Student has to upload documents to be approved|They are anxious and stressed over which documents need to be uploaded and when to do it|There is no clear timeline to follow and depending on the country dates and documents vary|Student just starting to make his exchange process|
+|4|Student needs to validate his grades|They are worried that they are doing the process wrong therefore invalidating their work in the exchange|Validating subjects is a very area depending task where each area is different and the grading of each university is different|Student who just returned from their exchange and needs to validate his classes|
 
 ### Interview 2 | Sebastián Casanova
 |Situtation|What?|How?|Why?|Who?|
