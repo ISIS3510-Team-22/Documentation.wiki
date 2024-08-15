@@ -13,7 +13,11 @@
 |Alan Fonseca||||
 |Carlos García||||
 |Germán Moreno||||
-|Camilo Morillo|Clothes in Bogota (Reuse)|||
+|Camilo Morillo|Clothes in Bogota (Reuse)|
+
+https://github.com/user-attachments/assets/96f689b6-8b83-423f-a6ee-20af9e0419aa
+
+||
 
 # Interview Situations
 ### Interview 1 | Santiago Ayala
