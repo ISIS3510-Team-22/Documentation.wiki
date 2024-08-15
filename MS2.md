@@ -53,10 +53,10 @@
 ### Interview 5 | Germán Moreno
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1|Student interested in participating in an exchange|||
-|2|Student that currently lives abroad|||
-|3|Administrative staff in charge of exchanges|||
-|4|Former exchange student|||
+|1||||Student interested in participating in an exchange|
+|2||||Student that currently lives abroad|
+|3||||Administrative staff in charge of exchanges|
+|4||||Former exchange student|
 
 ### Interview 6 | Camilo Morillo
 |Situtation|What?|How?|Why?|Who?|
