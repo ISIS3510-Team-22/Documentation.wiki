@@ -37,10 +37,10 @@
 ### Interview 3 | Alan Fonsenca
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1||||
-|2||||
-|3||||
-|4||||
+|1|Students parking during peak hours|||
+|2|Students parking during special events|||
+|3|Students parking when arriving late|||
+|4|Students parking with limited time|||
 
 ### Interview 4 | Carlos García
 |Situtation|What?|How?|Why?|Who?|
