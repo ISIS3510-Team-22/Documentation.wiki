@@ -2,7 +2,7 @@
 * Los Andes Parking App
 * Campus interactive map application
 * Clothes in Bogota (Reuse)
-* Exchange Bliss: Simplifying the Journey
+* Exchange Bliss: Simplifying the Journey - The access to information when doing an exchange makes the whole process rather stressful, and consumes too much time unnecessarily
 
 # Interviews
 
