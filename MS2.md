@@ -13,7 +13,9 @@
 |Alan Fonseca||||
 |Carlos García|Campus interactive map application| https://github.com/user-attachments/assets/62f6054c-8388-4a5f-88cc-9db48f09772d||
 |Germán Moreno||||
-|Camilo Morillo|Clothes in Bogota (Reuse)|https://github.com/user-attachments/assets/96f689b6-8b83-423f-a6ee-20af9e0419aa||
+|Camilo Morillo|Clothes in Bogota (Reuse)|https://github.com/user-attachments/assets/96f689b6-8b83-423f-a6ee-20af9e0419aa|https://github.com/user-attachments/assets/027e98b3-2c7e-43b3-b801-5fe4da1289bc|
+
+
 
 # Interview Situations
 ### Interview 1 | Santiago Ayala
