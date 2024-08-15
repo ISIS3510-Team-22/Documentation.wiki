@@ -39,10 +39,10 @@
 ### Interview 3 | Alan Fonseca
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1|Students parking during peak hours|||
-|2|Students parking during special events|||
-|3|Students parking when arriving late|||
-|4|Students parking with limited time|||
+|1|Parking during peak hours| They get stressed and impatient having to park at the University parking | Parking at the university parking is really slow, they have to wait in line without the knowledge if there will be a parking spot available for them when it´s their turn| Students with cars, that drive to the university |
+|2|Parking during special events|| Students with cars, teachers, administratives and external people |
+|3|Parking when arriving late|| All kind of students, the ones who drive, and the ones that use wheels service to arrive at the university |
+|4|Parking with limited time|| Students, teachers and administratives|
 
 ### Interview 4 | Carlos García
 |Situtation|What?|How?|Why?|Who?|
