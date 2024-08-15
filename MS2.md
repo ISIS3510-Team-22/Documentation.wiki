@@ -1,6 +1,6 @@
 # Selected problems
 * Los Andes Parking App
-* Campus interactive map application
+* Campus interactive map application : Moving around the university and getting to know places to eat, study and all sort of activities can be difficult for newcomers
 * Clothes in Bogota (Reuse)
 * Exchange Bliss: Simplifying the Journey
 
