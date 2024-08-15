@@ -9,7 +9,7 @@
 |Team member |Interview Problem |Full interview|Interview summary|
 |------------|------------------|--------------|-----------------|
 |Santiago Ayala||||
-|Sebastián Casanova||||
+|Sebastián Casanova|Andes Parking App|[Full interview](https://github.com/user-attachments/assets/b74a0843-7ace-444f-9e25-35f0e3f7bda2)|[Summary](https://github.com/user-attachments/assets/c8a3bad0-e8d8-48ed-8f6e-085af7c83cd5)|
 |Alan Fonseca|Andes Parking App| [Full interview](https://github.com/user-attachments/files/16621393/InterviewAlan.zip)||
 |Carlos García|Campus interactive map application| https://github.com/user-attachments/assets/62f6054c-8388-4a5f-88cc-9db48f09772d Transcript: [Entrevista Interactive map_original.txt](https://github.com/user-attachments/files/16621084/Entrevista.Interactive.map_original.txt) |[interview summary.txt](https://github.com/user-attachments/files/16621137/interview.summary.txt)|
 |Germán Moreno|Exchange Bliss|[Full interview](https://github.com/user-attachments/assets/2f8d7428-4bfe-46b3-8241-16414ae112bc)|[Summary](https://github.com/user-attachments/assets/cd9e059a-24b3-4dc5-8d02-c5edf37e7897)|
