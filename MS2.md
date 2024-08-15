@@ -2,7 +2,7 @@
 * Los Andes Parking App
 * Campus interactive map application
 * Clothes in Bogota (Reuse)
-* Exchange Bliss: Simplifying the Journey - The access to information when doing an exchange makes the whole process rather stressful, and consumes too much time unnecessarily
+* Exchange Bliss: Simplifying the Journey
 
 # Interviews
 
@@ -11,7 +11,7 @@
 |Santiago Ayala||||
 |Sebastián Casanova||||
 |Alan Fonseca||||
-|Carlos García|Campus interactive map application| https://github.com/user-attachments/assets/62f6054c-8388-4a5f-88cc-9db48f09772d [Entrevista Interactive map_original.txt](https://github.com/user-attachments/files/16621084/Entrevista.Interactive.map_original.txt) ||
+|Carlos García|Campus interactive map application| https://github.com/user-attachments/assets/62f6054c-8388-4a5f-88cc-9db48f09772d Transcript: [Entrevista Interactive map_original.txt](https://github.com/user-attachments/files/16621084/Entrevista.Interactive.map_original.txt) ||
 |Germán Moreno|Exchange Bliss|https://github.com/user-attachments/assets/2f8d7428-4bfe-46b3-8241-16414ae112bc||
 |Camilo Morillo|Clothes in Bogota (Reuse)|https://github.com/user-attachments/assets/96f689b6-8b83-423f-a6ee-20af9e0419aa|https://github.com/user-attachments/assets/027e98b3-2c7e-43b3-b801-5fe4da1289bc|
 
