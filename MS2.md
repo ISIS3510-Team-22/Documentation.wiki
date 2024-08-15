@@ -40,9 +40,9 @@
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
 |1|Parking during peak hours| They get stressed and impatient having to park at the University parking | Parking at the university parking is really slow, they have to wait in line without the knowledge if there will be a parking spot available for them when it´s their turn| Students with cars, that drive to the university |
-|2|Parking during special events|| Students with cars, teachers, administratives and external people |
-|3|Parking when arriving late|| All kind of students, the ones who drive, and the ones that use wheels service to arrive at the university |
-|4|Parking with limited time|| Students, teachers and administratives|
+|2|Parking during special events| They get impatient while a special event | The traffic and entry to the parking of the university and other parking lots, becomes very slow and stressful due to the increase of people nearby the university | Students with cars, teachers, administratives and external people |
+|3|Parking when arriving late| They get very stressed and in a hurry | Having the pressure of going late makes everything more stressful because they start to focus on going late and try to speed more and making everything faster than in a normal situation. Adding the fact that they don´t know where to park due to the low availabilty of the university parking | All kind of students, the ones who drive, and the ones that use wheels service to arrive at the university |
+|4|Parking with limited time| People get really hurried because they acknowledge the lack of time, they stop thinking in important things | The lack of time makes them stop thinking in parking well, they just think in parking the fastest as posible way | Students, teachers and administratives |
 
 ### Interview 4 | Carlos García
 |Situtation|What?|How?|Why?|Who?|
