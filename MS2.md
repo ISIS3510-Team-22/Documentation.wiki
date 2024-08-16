@@ -86,3 +86,4 @@ The decision making was done by placing in a padlet all the different ideas each
 
 
 # Solution Prototype video
+The prototype was implemented in a [figma document](https://www.figma.com/design/3ttx7sAGn7fx10ehqkuS4G/Prototype-1---Mobile-dev?node-id=0-1&t=pr1PJKL4yLh0bJsY-0) highlighting the main functions that are desired for the application.
