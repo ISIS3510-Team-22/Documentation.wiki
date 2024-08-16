@@ -49,7 +49,7 @@
 |:-----------:|-----|----|----|----|
 |1|Students at the university are trying to get to a classroom| They may be stressed and anxious watching their phone not knowing where the building where the classroom is|Its the space between classes and the paths are packed, everyone is moving to get to another class, itys hard to pass through|Young individual with little to none knowledge about the university facilities or the building ditribution
 |2|Exchange students new to the facilities|They look concerned and trying to get to comunicate with anyone to get help|They have just arrived to the country and dont know where anything in the facilities is located|International students that are new to the university and havent had a tour around the facilities.
-|3|New professor in the university|||
+|3|New professor in the university|They may feel anxious and might have fear to arrive late to their class| Punctuality is key, specially for professors. They wouldn't like arriving late to their first classes. | Professors new to the campus
 |4|Guest invited to the university|||
 
 ### Interview 5 | Germán Moreno
