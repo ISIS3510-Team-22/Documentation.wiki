@@ -74,7 +74,7 @@
 
 [Journey map 2](https://www.canva.com/design/DAGN98fItzQ/YUmEMeTL9GAjGfoG1yZTIQ/edit?utm_content=DAGN98fItzQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-<img src="https://github.com/user-attachments/assets/1033fb8f-d10c-42d7-b080-8a807598939e" width="700" >
+<img src="https://github.com/user-attachments/assets/d72f2e33-067c-4f90-9467-4b9e1faf2b8d" width="700" >
 
 
 # Brainstorming process
