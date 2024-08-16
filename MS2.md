@@ -63,9 +63,9 @@
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
 |1|People have clothes that can't use anymore|They try to use the clothes but realize that they can't use it anymore|The clothes are too small for them| Any Bogota citizen who have old clothes
-|2|Low resources people doesn't have decent clothes to use|People with lower resoucers wants some decents clothes to use so they can live decently|Because they don't have the resources to buy decents clothes|Bogota citizens with low resources
-|3|Charity organizations wants to give used clothes but they don't have enough clothes|The charity organizations that gives clothes to people of lower resources doesn't have enough clothes to give|This is due to people just throw they old clothes instead of giving them to charity organizations|Charity organizations that gives clothes
-|4|The increase of the contamination in the city|Discarted clothes that start to contaminate the city since they are non-organic|People just throw away the clothes that they don't use anymore increasing the contamination on the city|Any Bogota citizen who have old clothes
+|2|Low resources people doesn't have decent clothes to use|People with lower resoucers wants some decents clothes to use so they can live decently|Because they don't have the resources to buy decent clothes|Bogota citizens with low resources
+|3|Charity organizations doesn't have enough clothes to give|The charity organizations that gives clothes to people of lower resources doesn't have enough clothes to give|This is due to people just throw they old clothes instead of giving them to charity organizations|Charity organizations that gives clothes
+|4|The increase of the contamination in the city|Discarted clothes that start to contaminate the city since they are non-organic|People just throw away the clothes that they don't use anymore increasing the contamination on the city|Bogota citizens that throw away old clothes
 
 # Journey Maps
 
