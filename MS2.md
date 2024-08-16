@@ -79,4 +79,6 @@
 
 # Brainstorming process
 
+[Padlet used  for brainstorming](https://uniandes.padlet.org/german_moreno/brainstorming-mobile-dev-qe2adreidvr496io)
+
 # Solution Prototype video
