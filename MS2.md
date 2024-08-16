@@ -62,7 +62,7 @@
 ### Interview 6 | Camilo Morillo
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1||||
+|1|People have clothes that can't use anymore|They try to use the clothes but realize that they can't use it anymore|The clothes are too small for them| Any Bogota citizen who have old clothes
 |2||||
 |3||||
 |4||||
