@@ -78,7 +78,11 @@
 
 
 # Brainstorming process
+The decision making was done by placing in a padlet all the different ideas each member of the team had regarding providing solutions taking into consideration the interviews and journey map. Each team member placed a minimum of 3 ideas, and then during a meeting the key points were extracted for the prototype creation, this meeting consisted of a conversation in which a voting was made defining the principal topics the team wanted to go with.
 
 [Padlet used  for brainstorming](https://uniandes.padlet.org/german_moreno/brainstorming-mobile-dev-qe2adreidvr496io)
+
+<img src=https://github.com/user-attachments/assets/06addd3f-eb8b-4e63-9706-14fc02cdbe32 width=700>
+
 
 # Solution Prototype video
