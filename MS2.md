@@ -68,6 +68,14 @@
 |4|The increase of the contamination in the city|Discarted clothes that start to contaminate the city since they are non-organic|People just throw away the clothes that they don't use anymore increasing the contamination on the city|Bogota citizens that throw away old clothes
 
 # Journey Maps
+[Journey map 1](https://www.canva.com/design/DAGN-dznVPI/Q3g2pdlmWCTedra_f6YCuA/edit?utm_content=DAGN-dznVPI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+<img src="https://github.com/user-attachments/assets/9a7e7827-f9fb-44e6-8f40-38407d2d2725" width="700" >
+
+[Journey map 2](https://www.canva.com/design/DAGN98fItzQ/YUmEMeTL9GAjGfoG1yZTIQ/edit?utm_content=DAGN98fItzQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+<img src="https://github.com/user-attachments/assets/1033fb8f-d10c-42d7-b080-8a807598939e" width="700" >
+
 
 # Brainstorming process
 
