@@ -30,10 +30,10 @@
 ### Interview 2 | Sebastián Casanova
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1||||
-|2||||
-|3||||
-|4||||
+|1|Student waiting in line to find a parking spot| The student is visibly frustrated and stressed. The situation is negatively affecting him, causing anxiety because he’s worried about being late for his class. |He is behaving this way because he is under pressure to arrive on time for his commitments at the university. The uncertainty of not knowing how long the wait will be or if he will even find a spot adds to his stress.| A student at Los Andes University with car. |
+|2|Using an external parking|The professor is navigating through tight spaces and busy streets with caution, yet with a growing sense of urgency. They are concerned about leaving their vehicle in a potentially unsafe or inconvenient location. The situation is causing stress, as they are pressed for time and worried about the security of their vehicle.|The professor is doing this because the university’s parking lot was full, and they had no choice but to look elsewhere.| This situation involves a professor who values punctuality and the safety of their vehicle.|
+|3|Waiting in the line and causing traffic|The student is sitting nervously in the car. The situation is making them anxious, as they can see the line behind them growing, with other drivers honking and becoming frustrated.|The student is waiting in line because they need to park their car to attend classes, and they have no alternative parking options.|The student is likely someone who drives to campus regularly and is familiar with the parking challenges.|
+|4|The class already started and he is in the line.|The student appears stressed and frustrated. The stress of missing class is so high.|The student is still in the parking lot line because the parking lot is full, and the line is moving slowly.|The student is likely someone who values their academic commitments and usually arrives on time.|
 
 ### Interview 3 | Alan Fonseca
 |Situtation|What?|How?|Why?|Who?|
