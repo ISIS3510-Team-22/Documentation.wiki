@@ -55,10 +55,10 @@
 ### Interview 5 | Germán Moreno
 |Situtation|What?|How?|Why?|Who?|
 |:-----------:|-----|----|----|----|
-|1||||Student interested in participating in an exchange|
-|2||||Student that currently lives abroad|
-|3||||Administrative staff in charge of exchanges|
-|4||||Former exchange student|
+|1|Acquire info after receiving an email about an opportunity to be part of an exchange|They are trying to get information about the program but find a lot of different info from different sources|The faculty has not removed old websites and doesn't show the same info as the main portal provided by the university|Student interested in participating in an exchange|
+|2|Experience stress and anxiety while managing the challenges of living abroad|Struggling with home sickness and adjusting to a new culture while maintaining academic performance|There is a general lack of mental health support from the home university while participating in the exchange program|Student that currently lives abroad|
+|3|Difficulty managing multiple exchange students' applications and communications|Administrative staff is overwhelmed by the volume of applications and emails, leading to delayed responses and potential errors|The current system is not transversal to all the faculties and has singularities that create delays on providing |Administrative staff in charge of exchanges|
+|4|Desire to mentor and support new exchange students but lacking a structured way to offer help|Wanting to provide guidance and share their experiences with new students, but finds it challenging to connect in an organized manner|There is no platform or structured system for former exchange students to mentor and support new students, which could facilitate valuable knowledge sharing and peer support|Former exchange student|
 
 ### Interview 6 | Camilo Morillo
 |Situtation|What?|How?|Why?|Who?|
