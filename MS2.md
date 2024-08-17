@@ -1,7 +1,7 @@
 # Selected problems
-* Los Andes Parking App
+* Los Andes Parking App : Waiting for a parking lot to be free and not knowing how much time you are going to spend making the line is really stressful and inefficient.
 * Campus interactive map application : Moving around the university and getting to know places to eat, study and all sort of activities can be difficult for newcomers
-* Clothes in Bogota (Reuse)
+* Clothes in Bogota (Reuse) : The fasihion industry is heavily polluting, connecting the right people may help reduce its impact and give clothes another use or purpose
 * Exchange Bliss: Simplifying the Journey: The difficult access to information when doing an exchange makes the whole process rather stressful and consumes too much time unnecessarily 
 
 # Interviews
