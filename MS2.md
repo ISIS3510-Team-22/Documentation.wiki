@@ -90,5 +90,6 @@ The prototype was implemented in a [figma document](https://www.figma.com/design
 
 Please click on the image below to go to the video demonstration.
 
-[<img src=https://github.com/user-attachments/assets/5a4d1d4f-8af8-4470-884d-0650665ff393 width=700>](https://youtu.be/wc6LdQiid3w)
+
+[<img src=https://github.com/user-attachments/assets/08278320-9bfa-4c7f-afd5-0cea4115e0c6 width=700>](https://youtu.be/wc6LdQiid3w)
 
