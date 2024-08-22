@@ -1,4 +1,5 @@
 # Brainstorming process
+[Link to brainstorming padlet](https://uniandes.padlet.org/german_moreno/brainstorming-mobile-dev-ms3-dmf7ox2sdmqmvu1p)
 
 # Decision process
 # Empathy maps
