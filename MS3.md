@@ -11,7 +11,7 @@
 
 <img src=https://github.com/user-attachments/assets/f241ed4d-0f3e-408c-a060-4b06ffe071c0 width=700>
 
-![image](https://github.com/user-attachments/assets/ab0256c3-a134-46a9-9bae-7e69cef9b88d width=700)
+<img src=https://github.com/user-attachments/assets/ab0256c3-a134-46a9-9bae-7e69cef9b88d width=700>
 
 
 
