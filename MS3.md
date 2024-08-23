@@ -7,9 +7,10 @@
 
 <img src=https://github.com/user-attachments/assets/d644a57a-7023-45f8-a243-6f0ad874a32a width=700>
 
+<img src=https://github.com/user-attachments/assets/afb26f9a-b92c-4cea-b037-2de27c6411d3 width=700)
 
 
-![image](https://github.com/user-attachments/assets/118ee617-93b3-4367-9b72-77831c178f85)
+
 
 # Personas
 [Link to the personas diagrams](https://app.diagrams.net/#G1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp#%7B%22pageId%22%3A%22FEKjINcDisIPV5KZee3t%22%7D) (All of them are in a single file)
