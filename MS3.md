@@ -13,7 +13,7 @@
 
 <img src=https://github.com/user-attachments/assets/a4a9466a-11aa-47d2-938e-2d1b88561371 width=700>
 
-
+<img src=https://github.com/user-attachments/assets/940d3058-eb3a-42e3-a141-52eea47b9a02 width=700>
 
 
 # Personas
