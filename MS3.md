@@ -4,13 +4,13 @@
 For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem.
 
 After making the brainstorming, we defined the following problems:
-* Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
+1. Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
 
 
-* The student is unaware of the educational quality of the universities that offer exchanges or the emphasis in which the institution specializes. 
+2. The student is unaware of the educational quality of the universities that offer exchanges or the emphasis in which the institution specializes. 
 
 
-* There is no single source of information and it may not be up to date so the student may waste time searching for the right information.
+3. There is no single source of information and it may not be up to date so the student may waste time searching for the right information.
 
 
 # Decision process
