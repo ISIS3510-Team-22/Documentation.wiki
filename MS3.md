@@ -38,7 +38,13 @@ Based on the problems that were generated from the brainstorming and the prototy
 
 
 # Personas
-[Link to the personas diagrams](https://app.diagrams.net/#G1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp#%7B%22pageId%22%3A%22FEKjINcDisIPV5KZee3t%22%7D) (All of them are in a single file)
+[Link to the personas diagrams](https://drive.google.com/file/d/1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp/view?usp=sharing) (All of them are in a single file)
+
+<img src=https://github.com/user-attachments/assets/0b500d6f-c9db-4743-862c-7ee7236804ee width=700>
+<img src=https://github.com/user-attachments/assets/05e914cd-bdb7-43ab-a7d3-9b18ce0913c1 width=700>
+<img src=https://github.com/user-attachments/assets/3695480b-14a9-4953-a9a9-9381e5111514 width=700>
+
+
 
 # Solution description
 Based on the brainstorming processes done, the insights gathered and the feedback received, the proposed solution is to implement a chat that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students, so they have a support network in case they need it. As for the solution development a database is needed for storing the chats and holding the session information. To identify the users location the GPS will be used in order to connect them with other students around. This should help our users to relieve some stress and have less uncertainty when going abroad.
