@@ -3,6 +3,16 @@
 ![image](https://github.com/user-attachments/assets/f63ca338-aada-44d9-a86a-14325496df99)
 For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem.
 
+After making the brainstorming, we defined the following problems:
+* Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
+
+
+* The student is unaware of the educational quality of the universities that offer exchanges or the emphasis in which the institution specializes. 
+
+
+* There is no single source of information and it may not be up to date so the student may waste time searching for the right information.
+
+
 # Decision process
 
 Based on the problems that were generated from the brainstorming and the prototype, we decided to focus on the first problem to work on the sprint 1. This decision was made on a meeting with all the team members, in which each one proposed an argument about their top 2 ideas and why they would be relevant. By the end of this meeting the team voted and selected the option with more votes
