@@ -1,6 +1,9 @@
 # Brainstorming process
 [Link to brainstorming padlet](https://uniandes.padlet.org/german_moreno/brainstorming-mobile-dev-ms3-dmf7ox2sdmqmvu1p)
-![image](https://github.com/user-attachments/assets/f63ca338-aada-44d9-a86a-14325496df99)
+
+<img src=https://github.com/user-attachments/assets/d1a0a5e7-caa0-4cea-90bb-7a03d3576daf width=800>
+
+
 For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem.
 
 After making the brainstorming, we defined the following problems:
