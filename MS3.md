@@ -13,6 +13,9 @@ After making the brainstorming, we defined the following problems:
 3. There is no single source of information and it may not be up to date so the student may waste time searching for the right information.
 
 
+4. The student is scared to know which university is the best option for him based in the major and the languages that he speak.
+
+
 # Decision process
 
 Based on the problems that were generated from the brainstorming and the prototype, we decided to focus on the **first problem** to work on the sprint 1. This decision was made on a meeting with all the team members, in which each one proposed an argument about their top 2 ideas and why they would be relevant. By the end of this meeting the team voted and selected the option with more votes
