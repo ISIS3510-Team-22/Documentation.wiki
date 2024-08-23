@@ -4,6 +4,10 @@
 For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem.
 
 # Decision process
+
+Based on the problems that were generated from the brainstorming and the prototype, we decided to focus on the first problem (Y se linkea) to work on the sprint 1. This decision was made on a meeting with all the team members, in which each one voted for their preferred option and the one with more votes was selected.
+
+
 # Empathy maps
 [Link to the empathy maps](https://app.mural.co/t/myworkspace84508/m/myworkspace84508/1724096218779/87f9fb255cce58e8081bfc84d636b49a716ed626?sender=uacddf4a1072ddf3cd9dd4314) (All of them are in a single file)
 
