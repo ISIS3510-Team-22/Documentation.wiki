@@ -15,7 +15,7 @@ After making the brainstorming, we defined the following problems:
 
 # Decision process
 
-Based on the problems that were generated from the brainstorming and the prototype, we decided to focus on the first problem to work on the sprint 1. This decision was made on a meeting with all the team members, in which each one proposed an argument about their top 2 ideas and why they would be relevant. By the end of this meeting the team voted and selected the option with more votes
+Based on the problems that were generated from the brainstorming and the prototype, we decided to focus on the **first problem** to work on the sprint 1. This decision was made on a meeting with all the team members, in which each one proposed an argument about their top 2 ideas and why they would be relevant. By the end of this meeting the team voted and selected the option with more votes
 
 
 # Empathy maps
