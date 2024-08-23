@@ -13,7 +13,7 @@ For the new brainstorming process we built on the previous ideas and together wi
 
 <img src=https://github.com/user-attachments/assets/cf7a4a72-c7fd-4255-b09f-78f42f571f1f width=700>
 
-<img src=https://github.com/user-attachments/files/16733771/Empathy.maps_2024-08-23_21-25-26.pdf width=700>
+<img src=https://github.com/user-attachments/files/16733782/Empathy.maps_2024-08-23_21-28-40.pdf width=700>
 
 <img src=https://github.com/user-attachments/assets/a4a9466a-11aa-47d2-938e-2d1b88561371 width=700>
 
