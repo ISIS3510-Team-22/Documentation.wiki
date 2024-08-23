@@ -4,6 +4,9 @@
 # Decision process
 # Empathy maps
 [Link to the empathy maps](https://app.mural.co/t/myworkspace84508/m/myworkspace84508/1724096218779/87f9fb255cce58e8081bfc84d636b49a716ed626?sender=uacddf4a1072ddf3cd9dd4314) (All of them are in a single file)
+
+![image](https://github.com/user-attachments/assets/118ee617-93b3-4367-9b72-77831c178f85)
+
 # Personas
 [Link to the personas diagrams](https://app.diagrams.net/#G1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp#%7B%22pageId%22%3A%22FEKjINcDisIPV5KZee3t%22%7D) (All of them are in a single file)
 
