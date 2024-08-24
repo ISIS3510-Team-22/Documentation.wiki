@@ -4,7 +4,7 @@
 <img src=https://github.com/user-attachments/assets/d1a0a5e7-caa0-4cea-90bb-7a03d3576daf width=800>
 
 
-For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem.
+For the new brainstorming process we built on the previous ideas and together with the feedback provided by the interviewees we focused on proposing solutions involving smart features and context aware systems. For this purpose each member proposed at least one new idea with the purpose of narrowing down the hypothesis to the real problem. We made sure this ideas enchanced the user experience or used data in some form, so this ideas are more advanced than the previous ones, but also we wanted a good quantity of them.
 
 After making the brainstorming, we defined the following problems:
 1. Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
@@ -50,4 +50,4 @@ Based on the problems that were generated from the brainstorming and the prototy
 
 
 # Solution description
-Based on the brainstorming processes done, the insights gathered and the feedback received, the proposed solution is to implement a chat that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students, so they have a support network in case they need it. As for the solution development a database is needed for storing the chats and holding the session information. To identify the users location the GPS will be used in order to connect them with other students around. This should help our users to relieve some stress and have less uncertainty when going abroad.
+Based on the brainstorming processes done, the insights gathered and the feedback received, the proposed solution is to implement a chat that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students. Tis is because one of the main pain points is the anxiousness of going to a new country alone or have no experience with programs like this. So with the chat  they have a support network in case they need it. As for the solution development a database is needed for storing the chats and holding the session information. To identify the users location the GPS will be used in order to connect them with other students around, this so only people in the country or who were in the country appear as suggested chats. This should help our users to relieve some stress and have less uncertainty when going abroad as well as enhancing the overall exchange experience.
