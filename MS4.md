@@ -1,7 +1,11 @@
 # Problem and solution descriptions
 ## Problem
 
+Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
+
 ## Solution
+
+The proposed solution is to implement a chat that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students.
 
 # Additional Analytics Persona
 
