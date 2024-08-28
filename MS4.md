@@ -24,4 +24,16 @@ PAS Santiago Ayala
 
 # Business questions
 
+##### Type 1:
+1. How many users have experienced crahses while using the app in IOS?
+
+##### Type 2:
+1. Do users enable gps while using the chat? Hacer abierta
+
+##### Type 3:
+1. How often do users change the chat wallpapers?
+
+##### Type 4:
+
+
 # VD Map
