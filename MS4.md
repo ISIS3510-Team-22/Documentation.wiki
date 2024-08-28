@@ -7,6 +7,19 @@
 
 # Problem-Alternative-Solutions (PAS) diagrams
 
+PAS Santiago Ayala
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I need to know which countries need visas and what steps to follow to have a fast and successful visa application, so I can go on a exchange                      |
+| **A**lternatives | I look up guides on the internet and follow through with the case that is most similar to mine                                                                    |
+| **S**olution     | An app has all the visas guides for every country where its available to do an exchange with a step by step guide. This way its easy to access and easy to follow |
+
+| Element          | Description                                                                                                                                                      |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I am in an unknown place and I don't know any people here so I will feel lost multiple times a day, lonely and don't know what to do in my free time             |
+| **A**lternatives | I look up for reviews and suggestions of activities online and try to go to social places to meet people                                                         |
+| **S**olution     | A chat with people who are also from my university going to the exchange and a chat bot with suggestion  for activities based on my preferences and the context. |
+
 # Context canvas
 
 # Business questions
