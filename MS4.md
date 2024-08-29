@@ -40,6 +40,9 @@ PAS Camilo Morillo
 
 # Context canvas
 
+
+![image](https://github.com/user-attachments/assets/5cf8ca1e-f227-4041-925f-6955475d1a55)
+
 # Business questions
 
 ##### Type 1:
