@@ -46,7 +46,6 @@ PAS Camilo Morillo
 # Business questions
 
 ##### Type 1:
-1. How many users have experienced crahses while using the app in IOS?
 2. What is the traffic of the chat feature of the app on Android?
 
 ##### Type 2:
