@@ -44,12 +44,15 @@ PAS Camilo Morillo
 
 ##### Type 1:
 1. How many users have experienced crahses while using the app in IOS?
+2. What is the traffic of the chat feature of the app on Android?
 
 ##### Type 2:
 1. Do users enable gps while using the chat? Hacer abierta
+3. What is the main recommendation that the users made to the app?
 
 ##### Type 3:
 1. How often do users change the chat wallpapers?
+3. The users use oftenly the camera on the chat of the app?
 
 ##### Type 4:
 
