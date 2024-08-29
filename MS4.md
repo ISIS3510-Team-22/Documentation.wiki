@@ -30,13 +30,13 @@ PAS Camilo Morillo
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **P**roblem      | I don't know where are located the classrooms for my courses so I'm constantly lost |
 | **A**lternatives | Ask to the administrative people of the university the way to the classrooms|
-| **S**olution     | Chat with other students and get the information about the locations and buildings of the university |
+| **S**olution     | A chat with other students so I can get the information about the locations and buildings of the university |
 
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **P**roblem      |  |
-| **A**lternatives |  |
-| **S**olution     |  |
+| **P**roblem      | The lack of experience on academic exchanges that can lead to a lower quality of the exchange, academic problems and even an impact on the professional career |
+| **A**lternatives | Look for information and recommendations online so I can be a little bit more informed about the exchange |
+| **S**olution     | Have an mobile app with information about academic exchanges, past experiences from other students and be able to chat with them |
 
 # Context canvas
 
