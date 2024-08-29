@@ -24,6 +24,20 @@ PAS Santiago Ayala
 | **A**lternatives | I look up for reviews and suggestions of activities online and try to go to social places to meet people                                                         |
 | **S**olution     | A chat with people who are also from my university going to the exchange and a chat bot with suggestion  for activities based on my preferences and the context. |
 
+PAS Camilo Morillo
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | |
+| **A**lternatives | |
+| **S**olution     | |
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | |
+| **A**lternatives | |
+| **S**olution     | |
+
 # Context canvas
 
 # Business questions
