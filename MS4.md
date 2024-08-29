@@ -50,11 +50,11 @@ PAS Camilo Morillo
 2. What is the traffic of the chat feature of the app on Android?
 
 ##### Type 2:
-1. Do users enable gps while using the chat? Hacer abierta
+1. How useful do users find the visa guides?
 3. What is the main recommendation that the users made to the app?
 
 ##### Type 3:
-1. How often do users change the chat wallpapers?
+1. How often are the geographical chat suggestions being used and how active do they remain?
 3. The users use oftenly the camera on the chat of the app?
 
 ##### Type 4:
