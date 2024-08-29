@@ -66,7 +66,8 @@ PAS Carlos Garcia
 
 ##### Type 2:
 1. How useful do users find the visa guides?
-3. What is the main recommendation that the users made to the app?
+2. What is the main recommendation that the users made to the app?
+3. Which are the main countries exchange students visit?
 
 ##### Type 3:
 1. How often are the geographical chat suggestions being used and how active do they remain?
