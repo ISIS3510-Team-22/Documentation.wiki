@@ -38,6 +38,22 @@ PAS Camilo Morillo
 | **A**lternatives | Look for information and recommendations online so I can be a little bit more informed about the exchange |
 | **S**olution     | Have an mobile app with information about academic exchanges, past experiences from other students and be able to chat with them |
 
+PAS Carlos Garcia
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I'm not sure of the format in which the documents should be.  |
+| **A**lternatives | Look through diferent webpages for suggestions on the format to use |
+| **S**olution     | An app with blueprints of the diferent document formats. |
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | Keeping up with all the different deadlines of the aplication process is confusing. |
+| **A**lternatives | Set a reminder for each and every of the deadlines. |
+| **S**olution     | A timeline showing deadlines for each document and separating the documents needed depending on the career. |
+
+
+
 # Context canvas
 
 
