@@ -28,15 +28,15 @@ PAS Camilo Morillo
 
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **P**roblem      | |
-| **A**lternatives | |
-| **S**olution     | |
+| **P**roblem      | I don't know where are located the classrooms for my courses so I'm constantly lost |
+| **A**lternatives | Ask to the administrative people of the university the way to the classrooms|
+| **S**olution     | Chat with other students and get the information about the locations and buildings of the university |
 
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **P**roblem      | |
-| **A**lternatives | |
-| **S**olution     | |
+| **P**roblem      |  |
+| **A**lternatives |  |
+| **S**olution     |  |
 
 # Context canvas
 
