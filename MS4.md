@@ -73,19 +73,25 @@ PAS Carlos Garcia
 
 # Business questions
 
-##### Type 1:
-2. What is the traffic of the chat feature of the app on Android?
+### Type 1:
+1. How long does the chat takes to respond to the users' requests
 
-##### Type 2:
+### Type 2:
 1. How useful do users find the visa guides?
 2. What is the main recommendation that the users made to the app?
-3. Which are the main countries exchange students visit?
+3. 
+4. 
 
-##### Type 3:
+### Type 3:
 1. How often are the geographical chat suggestions being used and how active do they remain?
-3. The users use oftenly the camera on the chat of the app?
+2. How many prompts are sent to the chatbot per user on a weekly basis?
+3. Do users often use the camera on the chat of the app?
 
-##### Type 4:
+### Type 4:
+1. Which are the places where our users open the app the most?
+
+### Type 5:
+1. Which are the main countries exchange students visit?
 
 
 # VD Map
