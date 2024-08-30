@@ -33,9 +33,9 @@ PAS Germán Moreno
 
 |Element|              Description                       |
 |-------|------------------------------------------------|
-|Problem||
-|Alternative||
-|Solution||
+|Problem| I can't find the deadlines for submitting documents easily |
+|Alternative| I create events in my personal calendar |
+|Solution| A calendar inside the app that tracks important dates |
 
 
 PAS Camilo Morillo
