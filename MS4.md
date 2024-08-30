@@ -74,7 +74,7 @@ PAS Carlos Garcia
 # Business questions
 
 ### Type 1:
-1. How long does the chat takes to respond to the users' requests
+1. What is the average response time of the chat when responding to users' requests
 
 ### Type 2:
 1. How useful do users find the visa guides?
