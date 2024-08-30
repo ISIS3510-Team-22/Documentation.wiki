@@ -11,7 +11,8 @@ The proposed solution is to implement an app that allows current exchange studen
 
 # Problem-Alternative-Solutions (PAS) diagrams
 
-PAS Santiago Ayala
+**PAS Santiago Ayala**
+
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **P**roblem      | I need to know which countries need visas and what steps to follow to have a fast and successful visa application, so I can go on a exchange                      |
@@ -24,7 +25,8 @@ PAS Santiago Ayala
 | **A**lternatives | I look up for reviews and suggestions of activities online and try to go to social places to meet people                                                         |
 | **S**olution     | A chat with people who are also from my university going to the exchange and a chat bot with suggestion  for activities based on my preferences and the context. |
 
-PAS Germán Moreno
+**PAS Germán Moreno**
+
 |Element|              Description                       |
 |-------|------------------------------------------------|
 |**P**roblem| I find that there are many websites pointing to contradicting information |
@@ -38,7 +40,7 @@ PAS Germán Moreno
 |**S**olution| A calendar inside the app that tracks important dates |
 
 
-PAS Camilo Morillo
+**PAS Camilo Morillo**
 
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,7 +54,7 @@ PAS Camilo Morillo
 | **A**lternatives | Look for information and recommendations online so I can be a little bit more informed about the exchange |
 | **S**olution     | Have an mobile app with information about academic exchanges, past experiences from other students and be able to chat with them |
 
-PAS Carlos Garcia
+**PAS Carlos Garcia**
 
 | Element          | Description                                                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -66,7 +68,8 @@ PAS Carlos Garcia
 | **A**lternatives | Set a reminder for each and every of the deadlines. |
 | **S**olution     | A timeline showing deadlines for each document and separating the documents needed depending on the career. |
 
-PAS Sebastián Casanova Ospina
+**PAS Sebastián Casanova Ospina**
+
 |Element|              Description                       |
 |-------|------------------------------------------------|
 |**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
