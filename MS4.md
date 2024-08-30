@@ -86,7 +86,9 @@ PAS Sebastián Casanova Ospina
 # Business questions
 
 ### Type 1:
-1. What is the average response time of the chat when responding to users' requests
+1. What is the average response time of the chatbot when responding to users' requests
+
+   Description: This question aims to understand the wait times that the users face while using an specific feature (chatbot)
 
 ### Type 2:
 1. How useful do users find the visa guides?
@@ -96,14 +98,22 @@ PAS Sebastián Casanova Ospina
 
 ### Type 3:
 1. How often are the geographical chat suggestions being used and how active do they remain?
+   
+   Description: This question focuses on understanding the moments and locations in which the chat is used. The goal is to develop better strategies to place advertisements, and send notifications in the moments that the user might have more attention.
 2. How many prompts are sent to the chatbot per user on a weekly basis?
+    
+   Description: This question aims to study the use of the chatbot to increase its performance and showing the users new ways to make use of it in case that there is a low usage
+
 3. Do users often use the camera on the chat of the app?
 
 ### Type 4:
 1. Which are the places where our users open the app the most?
 
-### Type 5:
+### Type 5 (*):
 1. Which are the main countries exchange students visit?
+
+   Description: This question has the intention of analyze the data of the location of the exchange students and improve their experience on the app 
+based on the collected information.
 
 
 # VD Map
