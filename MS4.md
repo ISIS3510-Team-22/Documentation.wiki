@@ -69,9 +69,8 @@ PAS Carlos Garcia
 
 
 # Context canvas
+<img src=https://github.com/user-attachments/assets/0cd330d8-f5c9-4f51-a3a6-bc195cc10ae1 width=700>
 
-
-![image](https://github.com/user-attachments/assets/5cf8ca1e-f227-4041-925f-6955475d1a55)
 
 # Business questions
 
