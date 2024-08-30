@@ -5,7 +5,7 @@ Uncertainty that students have regarding the new environment they will arrive in
 
 ## Solution
 
-The proposed solution is to implement a chat that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students.
+The proposed solution is to implement an app that allows current exchange students to communicate with other exchange students located in the same country or city as well as with previous exchange students, providing as well guides to access easily to the resources and requirements and a chatbot that provides general suggestions on the process. The app will also have a university ranking and suggestion model.
 
 # Additional Analytics Persona
 
