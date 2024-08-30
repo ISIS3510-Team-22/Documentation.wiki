@@ -66,6 +66,18 @@ PAS Carlos Garcia
 | **A**lternatives | Set a reminder for each and every of the deadlines. |
 | **S**olution     | A timeline showing deadlines for each document and separating the documents needed depending on the career. |
 
+PAS Sebastián Casanova Ospina
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
+|**A**lternative|When i meet a person that is interested in apply to an exchange i told all my experience to help him.|
+|**S**olution|An app to upload my experience in my exchange and give a review about the university.|
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I don´t know how i can advise the people that are interesed in apply to an exchange of the doccuments, objectes or aspects that need to take into account.|
+|**A**lternative|When someone ask me i say to him all the aspects that need to know.|
+|**S**olution|An app where i can upload tips about the inscription and the life in the exchange|
 
 
 # Context canvas
