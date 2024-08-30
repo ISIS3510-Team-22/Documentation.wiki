@@ -27,15 +27,15 @@ PAS Santiago Ayala
 PAS Germán Moreno
 |Element|              Description                       |
 |-------|------------------------------------------------|
-|Problem| I find that there are many websites pointing to contradicting information |
-|Alternative| I go in person to the university's exchange office to confirm what steps I need to follow for my specific case |
-|Solution| A chatbot powered by AI that has access to all the information and allows for the users to ask about specific topics for different students |
+|**P**roblem| I find that there are many websites pointing to contradicting information |
+|**A**lternative| I go in person to the university's exchange office to confirm what steps I need to follow for my specific case |
+|**S**olution| A chatbot powered by AI that has access to all the information and allows for the users to ask about specific topics for different students |
 
 |Element|              Description                       |
 |-------|------------------------------------------------|
-|Problem| I can't find the deadlines for submitting documents easily |
-|Alternative| I create events in my personal calendar |
-|Solution| A calendar inside the app that tracks important dates |
+|**P**roblem| I can't find the deadlines for submitting documents easily |
+|**A**lternative| I create events in my personal calendar |
+|**S**olution| A calendar inside the app that tracks important dates |
 
 
 PAS Camilo Morillo
