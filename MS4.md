@@ -24,6 +24,20 @@ PAS Santiago Ayala
 | **A**lternatives | I look up for reviews and suggestions of activities online and try to go to social places to meet people                                                         |
 | **S**olution     | A chat with people who are also from my university going to the exchange and a chat bot with suggestion  for activities based on my preferences and the context. |
 
+PAS Germán Moreno
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|Problem| I find that there are many websites pointing to contradicting information |
+|Alternative| I go in person to the university's exchange office to confirm what steps I need to follow for my specific case |
+|Solution| A chatbot powered by AI that has access to all the information and allows for the users to ask about specific topics for different students |
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|Problem||
+|Alternative||
+|Solution||
+
+
 PAS Camilo Morillo
 
 | Element          | Description                                                                                                                                                       |
