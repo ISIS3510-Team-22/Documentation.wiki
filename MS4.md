@@ -153,6 +153,6 @@ based on the collected information.
 
 [Link to VD map](https://drive.google.com/file/d/13ZMcU0QRgnlaPml0JulLrZ7D4OP6J7uV/view?usp=sharing)
 
-<img src=https://github.com/user-attachments/assets/7a2a9af3-c7b9-467d-b2ff-ec9858dae991 width=700>
+<img src=https://github.com/user-attachments/assets/7a2a9af3-c7b9-467d-b2ff-ec9858dae991 width=1200>
 
 
