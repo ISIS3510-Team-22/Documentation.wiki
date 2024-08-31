@@ -119,7 +119,9 @@ The proposed solution is to implement an app that allows current exchange studen
     
    Description: This question aims to study the use of the chatbot to increase its performance and showing the users new ways to make use of it in case that there is a low usage
 
-3. Do users often use the camera on the chat of the app?
+3. How much time do our users spend on the in app calendar?
+
+   Description: Knowing if this feature is highly used can help to decide if we should continue giving support and adding integrations and improvemetns to it.
 
 ### Type 4:
 1. Which are the businesses where our users open the app the most?
