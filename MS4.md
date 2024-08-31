@@ -99,7 +99,7 @@ The proposed solution is to implement an app that allows current exchange studen
    Description: This question aims to see the most used visa guides so we can highlight them and speed up the visa finding process, giving a better user 
    experience
 
-2. What is the main recommendation that the users made to the app?
+2. What steps can we take to reduce the number of clicks required to complete the application process?
 3. 
 4. 
 
