@@ -113,9 +113,9 @@ The proposed solution is to implement an app that allows current exchange studen
    Description: This question aims to see the most used visa guides so we can highlight them and speed up the visa finding process, giving a better user 
    experience
 
-2. What steps can we take to reduce the number of clicks required to complete the application process?
+2. What steps can we take to reduce the number of clicks required to get to a visa guide?
    
-   Description: This question aims to count the average number of clicks that a user takes to complete an application process. Less number of clicks may indicate that the process is less confusing or that the info is well distributed or accesible to our users.
+   Description: This question aims to count the average number of clicks that a user takes to get to any visaa guide it needs starting on the home screen. Less number of clicks may indicate that the process is less confusing or that the info is well distributed or accesible to our users.
 
 3. What are the languages that our users set the most on the app (app language)?
   
