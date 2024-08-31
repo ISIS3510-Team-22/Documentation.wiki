@@ -117,7 +117,9 @@ The proposed solution is to implement an app that allows current exchange studen
 3. Do users often use the camera on the chat of the app?
 
 ### Type 4:
-1. Which are the places where our users open the app the most?
+1. Which are the businesses where our users open the app the most?
+
+   Description: The main point or aim of this BQ is to get data on the businesses our users visit the most, so we could think about getting parternishps with this businesses.
 
 ### Type 5 (*):
 1. Which are the main countries exchange students visit?
