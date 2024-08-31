@@ -1,7 +1,7 @@
 # Problem and solution descriptions
 ## Problem
 
-Uncertainty that students have regarding the new environment they will arrive in and the methodologies and cultures to which they will have to adapt.
+Uncertainty that students applying to exchange programs have regarding topics like the new environment they will arrive in, the working or class methodologies and cultures to which they will have to adapt.
 
 ## Solution
 
