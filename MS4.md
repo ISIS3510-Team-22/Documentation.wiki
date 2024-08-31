@@ -103,7 +103,9 @@ The proposed solution is to implement an app that allows current exchange studen
    
    Description: This question aims to count the average number of clicks that a user takes to complete an application process. Less number of clicks may indicate that the process is less confusing or that the info is well distributed or accesible to our users.
 
-3. 
+3. What are the languages that our users set the most on the app (app language)?
+  
+   Description: Having a list of the most used languages on the app we could focus our efforts on the translations.
 4. 
 
 ### Type 3:
