@@ -150,3 +150,9 @@ based on the collected information.
 
 
 # VD Map
+
+[Link to VD map](https://app.diagrams.net/#G13ZMcU0QRgnlaPml0JulLrZ7D4OP6J7uV#%7B%22pageId%22%3A%22Co5nbBrR2NN09ta7Q-Ko%22%7D)
+
+<img src=https://github.com/user-attachments/assets/7a2a9af3-c7b9-467d-b2ff-ec9858dae991 width=700>
+
+
