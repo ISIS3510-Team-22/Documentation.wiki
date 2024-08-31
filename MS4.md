@@ -106,7 +106,10 @@ The proposed solution is to implement an app that allows current exchange studen
 3. What are the languages that our users set the most on the app (app language)?
   
    Description: Having a list of the most used languages on the app we could focus our efforts on the translations.
-4. 
+
+4. Which sections of the app do users spend most of the time on?
+
+   Description:Knowing which section, view or feature of the app is the most used, we could focus on improving that specific part so our users will continue to use the app and feel more satisfied while using it.
 
 ### Type 3:
 1. How often are the geographical chat suggestions being used and how active do they remain?
