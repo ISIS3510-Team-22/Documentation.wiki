@@ -86,9 +86,9 @@ The proposed solution is to implement an app that allows current exchange studen
 
 |Element|              Description                       |
 |-------|------------------------------------------------|
-|**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
-|**A**lternative|When i meet a person that is interested in apply to an exchange i told all my experience to help him.|
-|**S**olution|An app to upload my experience in my exchange and give a review about the university.|
+|**P**roblem|I feel isolated and lonely during my exchange because I don’t know anyone in the host country and am unsure how to meet new people.|
+|**A**lternative|I search for activities and places to meet people online, but it’s difficult to know where to go and who to trust.|
+|**S**olution|An app feature that connects students with others from the same university who are also on exchange, as well as a chatbot that suggests local activities and events based on the student’s interests. This would help students feel more connected and supported during their time abroad.|
 
 |Element|              Description                       |
 |-------|------------------------------------------------|
