@@ -94,7 +94,11 @@ The proposed solution is to implement an app that allows current exchange studen
    Description: This question aims to understand the wait times that the users face while using an specific feature (chatbot)
 
 ### Type 2:
-1. How useful do users find the visa guides?
+1. What are the most visited visa guides?
+
+   Description: This question aims to see the most used visa guides so we can highlight them and speed up the visa finding process, giving a better user 
+   experience
+
 2. What is the main recommendation that the users made to the app?
 3. 
 4. 
