@@ -82,6 +82,20 @@ The proposed solution is to implement an app that allows current exchange studen
 |**A**lternative|When someone ask me i say to him all the aspects that need to know.|
 |**S**olution|An app where i can upload tips about the inscription and the life in the exchange|
 
+**PAS Alan Snade Fonseca Garcia**
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
+|**A**lternative|When i meet a person that is interested in apply to an exchange i told all my experience to help him.|
+|**S**olution|An app to upload my experience in my exchange and give a review about the university.|
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
+|**A**lternative|When i meet a person that is interested in apply to an exchange i told all my experience to help him.|
+|**S**olution|An app to upload my experience in my exchange and give a review about the university.|
+
 
 # Context canvas
 <img src=https://github.com/user-attachments/assets/3af249f1-02db-46bd-855f-0890ef28ccfd width=700>
