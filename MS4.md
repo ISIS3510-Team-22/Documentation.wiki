@@ -100,6 +100,9 @@ The proposed solution is to implement an app that allows current exchange studen
    experience
 
 2. What steps can we take to reduce the number of clicks required to complete the application process?
+   
+   Description: This question aims to count the average number of clicks that a user takes to complete an application process. Less number of clicks may indicate that the process is less confusing or that the info is well distributed or accesible to our users.
+
 3. 
 4. 
 
