@@ -37,6 +37,8 @@
 ### Santiago QS Scenarios
 
 | Scenario Name          |     |
+| ---------------------- | --- |
+| Scenario Name          |     |
 | Quality attributes     |     |
 | App status and context |     |
 | Changes in the context |     |
