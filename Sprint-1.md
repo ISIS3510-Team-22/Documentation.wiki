@@ -44,6 +44,14 @@
 | Changes in the context |  The user doesn't have a realiable internet connection and mostly it is lost   |
 | System reaction        |  The app notifies the user by saying "Error sending message" and allows for a retry when connectivity is available   |
 
+| Element      | Description    |
+| ---------------------- | --- |
+| Scenario Name          |  User Interface Localization   |
+| Quality attributes     |   Usability, Language, Internationalization  |
+| App status and context |   The mobile phone recognizes its in a place with portuguese as the primary language  |
+| Changes in the context |  The user dowloads or opens the app for the first time in this new place  |
+| System reaction        |  The app notifies the user by offering to change the language of the interface to portuguese   |
+
 # 10. Ethics
 
 # 11. Collaboration
