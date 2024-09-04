@@ -36,13 +36,13 @@
 
 ### Santiago QS Scenarios
 
-| Scenario Name          |     |
+| Element      | Description    |
 | ---------------------- | --- |
-| Scenario Name          |     |
-| Quality attributes     |     |
-| App status and context |     |
-| Changes in the context |     |
-| System reaction        |     |
+| Scenario Name          |  Lack of internet when sending messages   |
+| Quality attributes     |   Connectivity, resilence  |
+| App status and context |   The mobile app is trying to send a text message between users  |
+| Changes in the context |  The user doesn't have a realiable internet connection and mostly it is lost   |
+| System reaction        |  The app notifies the user by saying "Error sending message" and allows for a retry when connectivity is available   |
 
 # 10. Ethics
 
