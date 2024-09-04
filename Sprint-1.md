@@ -29,7 +29,18 @@
 
 # 8. FS Scenarios
 
+### Santiago FS Scenarios:
+
+
 # 9. QS Scenarios
+
+### Santiago QS Scenarios
+
+| Scenario Name          |     |
+| Quality attributes     |     |
+| App status and context |     |
+| Changes in the context |     |
+| System reaction        |     |
 
 # 10. Ethics
 
