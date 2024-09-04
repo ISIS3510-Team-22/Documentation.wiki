@@ -31,6 +31,22 @@
 
 ### Santiago FS Scenarios:
 
+| Element           | Description |
+| ----------------- | ----------- |
+| Persona           | Student who has just chosen his destination country: Italy            |
+| Need              | He wishes to know the visa process he has to follow            |
+| Interaction       | He opens the app, goes to the visa section and selects the visa guide for Italy            |
+| Execution context | The app is connected to internet and working correctly            |
+| Expected outcome  | The student is sent to a different view in which the Italy visa process is explained in detail and has the option to add the visa events to the calendar            |
+
+| Element           | Description |
+| ----------------- | ----------- |
+| Persona           | Exchange student arrived a couple of days to his exchange country            |
+| Need              | She doesnt know what activities to do to get to know the city and the people            |
+| Interaction       | She opens the app, goes to the ai chat bot and asks it recomendations for Warsaw Poland            |
+| Execution context | She is connected to internet and the app is functioning correctly            |
+| Expected outcome  | The chatbot analyzes the prompts and answers with 3 places to visit and 3 activities to meet new people            |
+
 
 # 9. QS Scenarios
 
