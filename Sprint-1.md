@@ -1,22 +1,125 @@
 # 1. Generalities 
-## Problem Description:
+## Problem Description
+Uncertainty that students applying to exchange programs have regarding topics like the new environment they will arrive in, the working or class methodologies and cultures to which they will have to adapt.
+
 ## Proposed Solution
-## Revenue model:
+The proposed solution is to implement an app that allows current exchange students or students applying to exchange programs to communicate with other exchange students located in the same country or city as well as with previous exchange students, providing as well guides to access easily to the resources and requirements and a chatbot that provides general suggestions on the process. The app will also have a university ranking and suggestion model. 
+
+### Revenue model
+The app will be sold to the universities, and charged $5 per user on a monthly basis following the subscription model, thus allowing to not use ads and give a better user experience.
+
 ## Value Proposal:
+
+Navigate, connect, and handle paperwork with ease.
 
 ---
 
 # 2. PAS Structures
 
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I need to know which countries need visas and what steps to follow to have a fast and successful visa application, so I can go on a exchange                      |
+| **A**lternatives | I look up guides on the internet and follow through with the case that is most similar to mine                                                                    |
+| **S**olution     | An app has all the visas guides for every country where its available to do an exchange with a step by step guide. This way its easy to access and easy to follow |
+
+| Element          | Description                                                                                                                                                      |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I am in an unknown place and I don't know any people here so I will feel lost multiple times a day, lonely and don't know what to do in my free time             |
+| **A**lternatives | I look up for reviews and suggestions of activities online and try to go to social places to meet people                                                         |
+| **S**olution     | A chat with people who are also from my university going to the exchange and a chat bot with suggestion  for activities based on my preferences and the context. |
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem| I find that there are many websites pointing to contradicting information |
+|**A**lternative| I go in person to the university's exchange office to confirm what steps I need to follow for my specific case |
+|**S**olution| A chatbot powered by AI that has access to all the information and allows for the users to ask about specific topics for different students |
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem| I can't find the deadlines for submitting documents easily |
+|**A**lternative| I create events in my personal calendar |
+|**S**olution| A calendar inside the app that tracks important dates |
+
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I don't know where are located the classrooms for my courses so I'm constantly lost |
+| **A**lternatives | Ask to the administrative people of the university the way to the classrooms|
+| **S**olution     | A chat with other students so I can get the information about the locations and buildings of the university |
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | The lack of experience on academic exchanges that can lead to a lower quality of the exchange, academic problems and even an impact on the professional career |
+| **A**lternatives | Look for information and recommendations online so I can be a little bit more informed about the exchange |
+| **S**olution     | Have an mobile app with information about academic exchanges, past experiences from other students and be able to chat with them |
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | I'm not sure of the format in which the documents should be.  |
+| **A**lternatives | Look through diferent webpages for suggestions on the format to use |
+| **S**olution     | An app with blueprints of the diferent document formats. |
+
+| Element          | Description                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P**roblem      | Keeping up with all the different deadlines of the aplication process is confusing. |
+| **A**lternatives | Set a reminder for each and every of the deadlines. |
+| **S**olution     | A timeline showing deadlines for each document and separating the documents needed depending on the career. |
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I'm not sure about how i can help other students to apply to exchange programs.|
+|**A**lternative|When i meet a person that is interested in apply to an exchange i told all my experience to help him.|
+|**S**olution|An app to upload my experience in my exchange and give a review about the university.|
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I don´t know how i can advise the people that are interesed in apply to an exchange of the doccuments, objectes or aspects that need to take into account.|
+|**A**lternative|When someone ask me i say to him all the aspects that need to know.|
+|**S**olution|An app where i can upload tips about the inscription and the life in the exchange|
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I feel isolated and lonely during my exchange because I don’t know anyone in the host country and am unsure how to meet new people.|
+|**A**lternative|I search for activities and places to meet people online, but it’s difficult to know where to go and who to trust.|
+|**S**olution|An app that connects students with others from the same university who are also on exchange, as well as a chatbot that suggests local activities and events based on the student’s interests. This would help students feel more connected and supported during their time abroad.|
+
+|Element|              Description                       |
+|-------|------------------------------------------------|
+|**P**roblem|I’m unsure of how to prepare for life in a foreign country, including cultural norms, living arrangements, and everyday tasks.|
+|**A**lternative|I try to find information online or ask previous exchange students, but the advice is often generic and not specific to my situation.|
+|**S**olution|An app that provides personalized tips and advice from former exchange students, including detailed guides on cultural norms, housing, and day-to-day living in the host country. This would help students feel more prepared and confident before their exchange.|
+
 ---
 
 # 3. Context Canvas
+<img src=https://github.com/user-attachments/assets/3af249f1-02db-46bd-855f-0890ef28ccfd width=700>
 
 # 4. Personas
 ## Prospective
+
+[Link to the personas diagrams](https://drive.google.com/file/d/1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp/view?usp=sharing) (All of them are in a single file)
+
+<img src=https://github.com/user-attachments/assets/0b500d6f-c9db-4743-862c-7ee7236804ee width=700>
+<img src=https://github.com/user-attachments/assets/05e914cd-bdb7-43ab-a7d3-9b18ce0913c1 width=700>
+<img src=https://github.com/user-attachments/assets/3695480b-14a9-4953-a9a9-9381e5111514 width=700>
+
 ## Analytics
 
 # 5. Empathy Maps
+
+[Link to the empathy maps](https://app.mural.co/t/myworkspace84508/m/myworkspace84508/1724096218779/87f9fb255cce58e8081bfc84d636b49a716ed626?sender=uacddf4a1072ddf3cd9dd4314) (All of them are in a single file)
+
+<img src=https://github.com/user-attachments/assets/d644a57a-7023-45f8-a243-6f0ad874a32a width=700>
+
+<img src=https://github.com/user-attachments/assets/4e075c11-f90d-40b9-a096-327be6152921 width=700>
+
+<img src=https://github.com/user-attachments/assets/cf7a4a72-c7fd-4255-b09f-78f42f571f1f width=700>
+
+<img src=https://github.com/user-attachments/assets/0523565c-f3f1-44b2-a93f-d885454a25d0 width=700>
+
+<img src=https://github.com/user-attachments/assets/a4a9466a-11aa-47d2-938e-2d1b88561371 width=700>
+
+<img src=https://github.com/user-attachments/assets/940d3058-eb3a-42e3-a141-52eea47b9a02 width=700>
 
 # 6. Business Questions
 ## Type 1:
