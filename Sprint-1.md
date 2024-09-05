@@ -193,8 +193,8 @@ based on the collected information.
 | Element           | Description |
 | ----------------- | ----------- |
 | Persona           | Exchange student arrived a couple of days to his exchange country            |
-| Need              | She doesnt know what activities to do to get to know the city and the people            |
-| Interaction       | She opens the app, goes to the ai chat bot and asks it recomendations for Warsaw Poland            |
+| Need              | She doesn't know what activities to do to get to know the city and the people            |
+| Interaction       | She opens the app, goes to the ai chat bot and asks it recommendations for Warsaw Poland            |
 | Execution context | She is connected to internet and the app is functioning correctly            |
 | Expected outcome  | The chatbot analyzes the prompts and answers with 3 places to visit and 3 activities to meet new people            |
 
@@ -223,7 +223,7 @@ based on the collected information.
 |Persona| Exchange student who is already abroad |
 |Need| He doesn't know much people and wants to make friends and ask them about the university |
 |Interaction| He opens the app and navigates to the Chat where he can start interacting with other students nearby|
-|Execution context| He is connected to internet an the GPS is active (opstional) , the app is working properly|
+|Execution context| He is connected to internet an the GPS is active (optional) , the app is working properly|
 |Expected outcome| The app looks for other users that have the app open and have their GPS active and suggests to contact them.|
 
 | Element           | Description |
@@ -256,11 +256,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Exchange program administrator |
+|Need| He needs to give students from different majors accurate information. |
+|Interaction| He opens the app and adds multiple sources of information categorizing them in the process. |
+|Execution context| He has an active internet connection and the app functions normally |
+|Expected outcome| The database is updated with accurate information |
 
 | Element           | Description |
 | ----------------- | ----------- |
