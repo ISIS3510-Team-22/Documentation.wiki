@@ -125,11 +125,51 @@ Navigate, connect, and handle paperwork with ease.
 
 
 # 6. Business Questions
-## Type 1:
-## Type 2:
-## Type 3:
-## Type 4:
-## Type 5:
+### Type 1:
+1. What is the average response time of the chatbot when responding to users' requests
+
+   Description: This question aims to understand the wait times that the users face while using an specific feature (chatbot)
+
+### Type 2:
+1. What are the most visited visa guides?
+
+   Description: This question aims to see the most used visa guides so we can highlight them and speed up the visa finding process, giving a better user 
+   experience
+
+2. What steps can we take to reduce the number of clicks required to get to a visa guide?
+   
+   Description: This question aims to count the average number of clicks that a user takes to get to any visaa guide it needs starting on the home screen. Less number of clicks may indicate that the process is less confusing or that the info is well distributed or accesible to our users.
+
+3. What are the languages that our users set the most on the app (app language)?
+  
+   Description: Having a list of the most used languages on the app we could focus our efforts on the translations.
+
+4. Which sections of the app do users spend most of the time on?
+
+   Description:Knowing which section, view or feature of the app is the most used, we could focus on improving that specific part so our users will continue to use the app and feel more satisfied while using it.
+
+### Type 3:
+1. How often are the geographical chat suggestions being used and how active do they remain?
+   
+   Description: This question focuses on understanding the moments and locations in which the chat is used. The goal is to develop better strategies to place advertisements, and send notifications in the moments that the user might have more attention.
+2. How many prompts are sent to the chatbot per user on a weekly basis?
+    
+   Description: This question aims to study the use of the chatbot to increase its performance and showing the users new ways to make use of it in case that there is a low usage
+
+3. How much time do our users spend on the in app calendar?
+
+   Description: Knowing if this feature is highly used can help to decide if we should continue giving support and adding integrations and improvemetns to it.
+
+### Type 4:
+1. Which are the businesses where our users open the app the most?
+
+   Description: The main point or aim of this BQ is to get data on the businesses our users visit the most, so we could think about getting parternishps with this businesses.
+
+### Type 5 (*):
+1. Which are the main countries exchange students visit?
+
+   Description: This question has the intention of analyze the data of the location of the exchange students and improve their experience on the app 
+based on the collected information.
 
 # 7. VD Map
 
