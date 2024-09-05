@@ -1,6 +1,6 @@
 # 1. Generalities 
 ## Problem Description
-Uncertainty that students applying to exchange programs have regarding topics like the new environment they will arrive in, the working or class methodologies and cultures to which they will have to adapt.
+The process of seeking an exchange opportunity at university, which should be exciting, often becomes stressful due to scattered and inconsistent information, requiring students to sift through pages for relevant details. This is further compounded by the lack of a smooth arrival process at the exchange university, adding to the frustration. A streamlined, centralized system—such as a matrix summarizing requirements or an interactive platform—could alleviate this, saving time and reducing complexity. By simplifying both the application and arrival processes, universities could enhance the student experience and foster better engagement with exchange programs.
 
 ## Proposed Solution
 The proposed solution is to implement an app that allows current exchange students or students applying to exchange programs to communicate with other exchange students located in the same country or city as well as with previous exchange students, providing as well guides to access easily to the resources and requirements and a chatbot that provides general suggestions on the process. The app will also have a university ranking and suggestion model. 
@@ -100,8 +100,9 @@ Navigate, connect, and handle paperwork with ease.
 [Link to the personas diagrams](https://drive.google.com/file/d/1APsMx0DB3N9AUug00GBpqsPVKtQeIbWp/view?usp=sharing) (All of them are in a single file)
 
 <img src=https://github.com/user-attachments/assets/0b500d6f-c9db-4743-862c-7ee7236804ee width=700>
-<img src=https://github.com/user-attachments/assets/05e914cd-bdb7-43ab-a7d3-9b18ce0913c1 width=700>
-<img src=https://github.com/user-attachments/assets/3695480b-14a9-4953-a9a9-9381e5111514 width=700>
+<img src=https://github.com/user-attachments/assets/5438a459-ac4e-4716-b6b9-90eac6df2b19 width=700>
+<img src=https://github.com/user-attachments/assets/65c11d57-3af8-4ced-a997-45a842d68064 width=700>
+
 
 ## Analytics
 
@@ -109,17 +110,19 @@ Navigate, connect, and handle paperwork with ease.
 
 [Link to the empathy maps](https://app.mural.co/t/myworkspace84508/m/myworkspace84508/1724096218779/87f9fb255cce58e8081bfc84d636b49a716ed626?sender=uacddf4a1072ddf3cd9dd4314) (All of them are in a single file)
 
-<img src=https://github.com/user-attachments/assets/d644a57a-7023-45f8-a243-6f0ad874a32a width=700>
+<img src=https://github.com/user-attachments/assets/75f5b546-125c-47aa-aa6d-b6be429fd881 width=700>
 
-<img src=https://github.com/user-attachments/assets/4e075c11-f90d-40b9-a096-327be6152921 width=700>
+<img src=https://github.com/user-attachments/assets/d0a9034f-d31f-482e-930e-e989bd16fe05 width=700>
 
-<img src=https://github.com/user-attachments/assets/cf7a4a72-c7fd-4255-b09f-78f42f571f1f width=700>
+<img src=https://github.com/user-attachments/assets/82823d3c-9fcd-45b1-9fd5-465ba75c8e13 width=700>
 
-<img src=https://github.com/user-attachments/assets/0523565c-f3f1-44b2-a93f-d885454a25d0 width=700>
+<img src=https://github.com/user-attachments/assets/4ee95ab7-9bda-4b72-b44c-0c592ccdfa0a width=700>
 
-<img src=https://github.com/user-attachments/assets/a4a9466a-11aa-47d2-938e-2d1b88561371 width=700>
+<img src=https://github.com/user-attachments/assets/ec3a17d2-c96d-4d6a-88f0-4a7749639500 width=700>
 
-<img src=https://github.com/user-attachments/assets/940d3058-eb3a-42e3-a141-52eea47b9a02 width=700>
+<img src=https://github.com/user-attachments/assets/76c07481-f246-4ad2-9a3c-e878770da589 width=700>
+
+
 
 # 6. Business Questions
 ## Type 1:
