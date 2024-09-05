@@ -103,8 +103,9 @@ Navigate, connect, and handle paperwork with ease.
 <img src=https://github.com/user-attachments/assets/5438a459-ac4e-4716-b6b9-90eac6df2b19 width=700>
 <img src=https://github.com/user-attachments/assets/65c11d57-3af8-4ced-a997-45a842d68064 width=700>
 
-
 ## Analytics
+<img src=https://github.com/user-attachments/assets/98cff8fa-0b55-4d58-a4eb-15c66b55a000 width=700>
+
 
 # 5. Empathy Maps
 
