@@ -220,11 +220,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Exchange student who is already abroad |
+|Need| He doesn't know much people and wants to make friends and ask them about the university |
+|Interaction| He opens the app and navigates to the Chat where he can start interacting with other students nearby|
+|Execution context| He is connected to internet an the GPS is active (opstional) , the app is working properly|
+|Expected outcome| The app looks for other users that have the app open and have their GPS active and suggests to contact them.|
 
 | Element           | Description |
 | ----------------- | ----------- |
