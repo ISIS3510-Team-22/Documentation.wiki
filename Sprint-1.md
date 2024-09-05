@@ -178,7 +178,7 @@ based on the collected information.
 
 
 
-# 8. FS Scenarios
+# 8. Functional Scenarios  (FS)
 
 ### Santiago FS Scenarios:
 
@@ -289,7 +289,7 @@ based on the collected information.
 |Expected outcome||
 # 9. QS Scenarios
 
-### Santiago QS Scenarios
+### Santiago Quality Scenarios (QS)
 
 | Element      | Description    |
 | ---------------------- | --- |
