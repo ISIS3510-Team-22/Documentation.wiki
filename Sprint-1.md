@@ -198,7 +198,95 @@ based on the collected information.
 | Execution context | She is connected to internet and the app is functioning correctly            |
 | Expected outcome  | The chatbot analyzes the prompts and answers with 3 places to visit and 3 activities to meet new people            |
 
+### Sebastian FS Scenarios:
 
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+### Carlos FS Scenarios:
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+### Alan FS Scenarios:
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+### German FS Scenarios:
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+### Camilo FS Scenarios:
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
+
+| Element           | Description |
+| ----------------- | ----------- |
+|Persona||
+|Need||
+|Interaction||
+|Execution context||
+|Expected outcome||
 # 9. QS Scenarios
 
 ### Santiago QS Scenarios
@@ -219,7 +307,7 @@ based on the collected information.
 | Changes in the context |  The user dowloads or opens the app for the first time in this new place  |
 | System reaction        |  The app notifies the user by offering to change the language of the interface to portuguese   |
 
-### German QS Scenarios
+### Sebastian QS Scenarios
 
 | Element                | Description    |
 | ---------------------- | -------------- |
@@ -273,7 +361,7 @@ based on the collected information.
 |Changes in the context||
 |System reaction||
 
-### Sebastian QS Scenarios
+### German QS Scenarios
 
 | Element                | Description    |
 | ---------------------- | -------------- |
@@ -291,6 +379,23 @@ based on the collected information.
 |Changes in the context||
 |System reaction||
 
+### Camilo QS Scenarios
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
 
 # 10. Ethics
 
