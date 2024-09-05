@@ -173,6 +173,11 @@ based on the collected information.
 
 # 7. VD Map
 
+[Link to vdMap](https://app.diagrams.net/#G13ZMcU0QRgnlaPml0JulLrZ7D4OP6J7uV#%7B%22pageId%22%3A%22Co5nbBrR2NN09ta7Q-Ko%22%7D)
+<img src=https://github.com/user-attachments/assets/10b3f83f-7fa5-407c-b610-008c034f73fa width=1200>
+
+
+
 # 8. FS Scenarios
 
 ### Santiago FS Scenarios:
