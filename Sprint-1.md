@@ -228,11 +228,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Student who decided to apply for an exchange program|
+|Need| They want to research about the process and everything they need|
+|Interaction| They open the app and navigate to the tab that concentrates all the info about exchange programs|
+|Execution context| They may be or not connected to internet, the app is working properly.|
+|Expected outcome|The app should load all the resources the user is looking for|
 
 ### Alan FS Scenarios:
 
