@@ -11,6 +11,12 @@ The app will be sold to the universities, and charged $5 per user on a monthly b
 ## Value Proposal:
 
 Navigate, connect, and handle paperwork with ease.
+1. User needs
+2. Pain points (intensity
+and frequency)
+3. Alternatives
+4. How reachable is the
+customer? 
 
 ---
 
