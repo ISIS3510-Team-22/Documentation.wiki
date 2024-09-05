@@ -137,6 +137,10 @@ customer?
 
    Description: This question aims to understand the wait times that the users face while using an specific feature (chatbot)
 
+2. When does the backend experience the most requests from the users and how many
+
+   Description: This question aims to let us know when to escalate the resources and to what extent.
+
 ### Type 2:
 1. What are the most visited visa guides?
 
@@ -153,7 +157,7 @@ customer?
 
 4. Which sections of the app do users spend most of the time on?
 
-   Description:Knowing which section, view or feature of the app is the most used, we could focus on improving that specific part so our users will continue to use the app and feel more satisfied while using it.
+   Description: Knowing which section, view or feature of the app is the most used, we could focus on improving that specific part so our users will continue to use the app and feel more satisfied while using it.
 
 ### Type 3:
 1. How often are the geographical chat suggestions being used and how active do they remain?
@@ -165,12 +169,20 @@ customer?
 
 3. How much time do our users spend on the in app calendar?
 
-   Description: Knowing if this feature is highly used can help to decide if we should continue giving support and adding integrations and improvemetns to it.
+   Description: Knowing if this feature is highly used can help to decide if we should continue giving support and adding integrations and improvements to it.
+
+4. How many comments are left per university on the app?
+
+   Description: Knowing the amount of comments there are per university, this aims to let us know the engagement rate of our users with the comments function to see if it needs improvements.
 
 ### Type 4:
 1. Which are the businesses where our users open the app the most?
 
-   Description: The main point or aim of this BQ is to get data on the businesses our users visit the most, so we could think about getting parternishps with this businesses.
+   Description: The main point or aim of this BQ is to get data on the businesses our users visit the most, so we could think about getting partnerships with this businesses.
+
+2. What are the most searched universities for exchange programs?
+
+   Description: Knowing this ranking may help to decide which partnerships to prioritize and which ones to add.
 
 ### Type 5 (*):
 1. Which are the main countries exchange students visit?
@@ -178,11 +190,14 @@ customer?
    Description: This question has the intention of analyze the data of the location of the exchange students and improve their experience on the app 
 based on the collected information.
 
+2. How often do users access the information databases and guides provided
+   
+   Description: This depicts the usage rate of the guides provided and the concurrency of the databases.
+
 # 7. VD Map
 
 [Link to vdMap](https://app.diagrams.net/#G13ZMcU0QRgnlaPml0JulLrZ7D4OP6J7uV#%7B%22pageId%22%3A%22Co5nbBrR2NN09ta7Q-Ko%22%7D)
 <img src=https://github.com/user-attachments/assets/10b3f83f-7fa5-407c-b610-008c034f73fa width=1200>
-
 
 
 # 8. Functional Scenarios  (FS)
