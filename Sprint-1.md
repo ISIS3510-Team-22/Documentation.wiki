@@ -219,6 +219,79 @@ based on the collected information.
 | Changes in the context |  The user dowloads or opens the app for the first time in this new place  |
 | System reaction        |  The app notifies the user by offering to change the language of the interface to portuguese   |
 
+### German QS Scenarios
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+### Carlos QS Scenarios
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+### Alan QS Scenarios
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+### Sebastian QS Scenarios
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+| Element                | Description    |
+| ---------------------- | -------------- |
+|Scenario Name||
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
+
+
 # 10. Ethics
 
 # 11. Collaboration
