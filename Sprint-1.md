@@ -269,7 +269,7 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
+|Persona|  |
 |Need||
 |Interaction||
 |Execution context||
@@ -297,7 +297,7 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona| Student that is finishing is exchange |
+|Persona| Student that is finishing his exchange |
 |Need| He need information about the exchange finishing process |
 |Interaction| He opens the app and go to the information section and look for the exchange information |
 |Execution context| The corresponding information is already downloaded or his phone has internet access |
@@ -305,11 +305,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Exchange student that is not used to his new campus |
+|Need| He need recommendations about interesting places on the campus |
+|Interaction| Open the app, go to the chat feature and talk to people with more knowledge of the campus |
+|Execution context| His has internet access and there's people willing to talk with him|
+|Expected outcome| He interact with other students and get to know things about the campus |
 # 9. QS Scenarios
 
 ### Santiago Quality Scenarios (QS)
