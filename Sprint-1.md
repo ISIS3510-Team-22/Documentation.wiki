@@ -261,19 +261,19 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| A student who has just been accepted for an exchange program to Australia |
+|Need| The student wants to know more about the university in Australia where they will be studying, including reviews and important deadlines for their exchange program |
+|Interaction| The student opens the app, navigates to the section that lists countries with available exchange programs, selects "Australia," and clicks on the university they’ve been accepted to. They are shown the university’s description, along with reviews from other students. The student leaves a comment based on their initial experience with the application process. Afterward, they visit the calendar section to view and click on tasks related to their program’s important deadlines |
+|Execution context| The app is connected to the internet and the student has permission to leave a comment and access task details |
+|Expected outcome| The student can view detailed information and reviews about the university, leave a comment, and access a detailed view of the tasks and deadlines specific to their program. This gives them confidence in their preparation and helps them manage their application process effectively |
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona|  |
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| A student who is in the middle of their exchange program in Germany |
+|Need| The student is feeling homesick and wants to connect with other exchange students in Germany for social support and activity suggestions |
+|Interaction| The student opens the app, goes to the chat section, and filters the chatrooms to find other exchange students in Germany. They join the chat, introduce themselves, and ask for recommendations on social events and ways to meet people. While waiting for responses, they visit the AI chatbot section and ask for cultural tips and activities in their area |
+|Execution context| The app is connected to the internet, allowing access to the chat feature and the AI chatbot |
+|Expected outcome| The student connects with other exchange students in the same country through the chat, gaining social support. The AI chatbot also provides helpful suggestions for local cultural events, easing their homesickness and helping them feel more integrated into the community |
 
 ### German FS Scenarios:
 
