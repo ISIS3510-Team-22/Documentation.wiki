@@ -422,4 +422,8 @@ based on the collected information.
 
 # 10. Ethics
 
+Please click on the thumbnail to go to the video.
+
+[<img src=https://github.com/user-attachments/assets/27858547-f671-4e6a-973a-ef1841caa078 width=700>](https://youtu.be/feC1xg3mHf4)
+
 # 11. Collaboration
