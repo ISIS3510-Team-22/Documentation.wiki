@@ -297,11 +297,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Student that is finishing is exchange |
+|Need| He need information about the exchange finishing process |
+|Interaction| He opens the app and go to the information section and look for the exchange information |
+|Execution context| The corresponding information is already downloaded or his phone has internet access |
+|Expected outcome| The app shows the correct information that the student is looking for |
 
 | Element           | Description |
 | ----------------- | ----------- |
