@@ -372,19 +372,19 @@ based on the collected information.
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Low Phone Storage when Uploading a University Review |
+|Quality attributes| Performance, Scalability, Resilience |
+|App status and context| A large number of reviews and university rankings are being submitted simultaneously by multiple users |
+|Changes in the context| The server is receiving a high volume of data due to the number of users uploading reviews and ratings at the same time |
+|System reaction| The system automatically scales resources to handle the increased load. If the server becomes overwhelmed, the app queues submissions and provides feedback to users with a message: “Your review is being processed and will be uploaded shortly,” ensuring a smooth experience without crashes or slowdowns |
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Data Privacy during User Registration |
+|Quality attributes| Security, Privacy, Usability |
+|App status and context| A new student is registering for the app and entering personal information, such as their full name, email, and student ID |
+|Changes in the context| The student is concerned about the security of their personal data and wants to know how the app will protect it |
+|System reaction| The app implements end-to-end encryption for data transmission and storage. It provides the student with clear privacy policies, explaining how data is used and secured. The app requires strong passwords and offers two-factor authentication (2FA) to ensure the security of the student’s account |
 
 ### German QS Scenarios
 
