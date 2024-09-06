@@ -354,19 +354,19 @@ based on the collected information.
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name  | Change of UI colors |
+|Quality attributes| Usability, Accessibility|
+|App status and context| The app is showing the homepage or any content the user is consuming |
+|Changes in the context| The app detects that is almost night time |
+|System reaction| The app changes the color palette from light colors to more dark ones in order to ease the visual impact of our users|
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Exchange programs search|
+|Quality attributes| Performance, responsiveness|
+|App status and context| The user is logged into the app, looking for exchagen programs. They enter the search criteria and expect quick and accurate results.|
+|Changes in the context| The user applies a filter to the search.|
+|System reaction| The app processes the search criteria and filters and displays quicly the results.|
 
 ### Alan QS Scenarios
 
