@@ -287,11 +287,11 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona| Exchange student who is currently abroad. |
+|Need| She wants to explore new places in the exchange country. |
+|Interaction| She opens the app and uses the chat to get recommendations of places and businesses to visit. |
+|Execution context| She has an active internet connection and the app functions normally. |
+|Expected outcome| The chat should provide multiple existing places and stores to visit. |
 
 ### Camilo FS Scenarios:
 
