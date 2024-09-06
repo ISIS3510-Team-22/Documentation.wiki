@@ -443,7 +443,7 @@ In general terms, a Kanban board was created using the Github Projects tool from
 * 1 Empathy Map
 * Participated in the creation of the prototype and the corresponding video
 * Participated in the brainstorming processes held
-* Participoated in the decision process and the establishment of the proposed solution
+* Participated in the decision process and the establishment of the proposed solution
 * Helped to create the VD Map
 * Participated in the Ethics video
 
@@ -455,5 +455,19 @@ In general terms, a Kanban board was created using the Github Projects tool from
 ### Alan contributions
 
 ### Sebastian contributions
+
+* 2 Functional Scenarios (FS)
+* 2 Quality Scenarios (QS)
+* Helped with the Analytics Persona
+* Helped with 2 Persona Profiles
+* Interview
+* 1 Journey Map
+* 2 PAS list
+* 1 Empathy Map
+* Participated in the creation of the prototype and the corresponding video
+* Participated in the brainstorming processes held
+* Participated in the decision process and the establishment of the proposed solution
+* Helped to create the Context Canvas
+* Participated in the Ethics video
 
 ### Camilo contributions
