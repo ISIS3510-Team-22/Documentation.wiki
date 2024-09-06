@@ -308,8 +308,9 @@ based on the collected information.
 |Persona| Exchange student that is not used to his new campus |
 |Need| He need recommendations about interesting places on the campus |
 |Interaction| Open the app, go to the chat feature and talk to people with more knowledge of the campus |
-|Execution context| His has internet access and there's people willing to talk with him|
+|Execution context| His phone has internet access and there's people willing to talk with him|
 |Expected outcome| He interact with other students and get to know things about the campus |
+
 # 9. QS Scenarios
 
 ### Santiago Quality Scenarios (QS)
@@ -407,15 +408,15 @@ based on the collected information.
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Real time translation |
+|Quality attributes|User experience, usability, multilanguage|
+|App status and context| The app recognizes the languages that the student can understand |
+|Changes in the context| User receive messages on a language that he doesn't understand |
+|System reaction| Translate the messages on real time to a language that the user can understand |
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
+|Scenario Name| Integration with university portals |
 |Quality attributes||
 |App status and context||
 |Changes in the context||
