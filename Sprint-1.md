@@ -417,10 +417,10 @@ based on the collected information.
 | Element                | Description    |
 | ---------------------- | -------------- |
 |Scenario Name| Integration with university portals |
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Quality attributes| Reliability, usability, iteroperability, scalability |
+|App status and context| The app have access and can retrieve information from university portals |
+|Changes in the context| User looks for the latest information of the university |
+|System reaction| Retrieve information from the university portals and display it for the user |
 
 # 10. Ethics
 
