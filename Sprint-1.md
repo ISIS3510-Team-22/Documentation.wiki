@@ -98,8 +98,8 @@ customer?
 ---
 
 # 3. Context Canvas
-![Context-canvas drawio](https://github.com/user-attachments/assets/bc12542e-e6bc-4c42-a708-dd1242ed16bd)
 
+<img src=https://github.com/user-attachments/assets/43d35d6b-36d1-4be6-b57f-ed208b39d1ba width=700>
 
 # 4. Personas
 ## Prospective
