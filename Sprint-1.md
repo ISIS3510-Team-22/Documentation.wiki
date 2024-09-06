@@ -467,7 +467,7 @@ In general terms, a Kanban board was created using the Github Projects tool from
 * Participated in the decision process and the establishment of the proposed solution
 * Helped to create the Context Canvas
 * Participated in the Ethics video
-* Participated in the creation and development of business questions
+* Participated in the process of choosing and development of business questions
 
 ### Sebastian contributions
 
