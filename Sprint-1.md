@@ -331,21 +331,22 @@ based on the collected information.
 
 ### Sebastian QS Scenarios
 
-| Element                | Description    |
-| ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+| Element                | Description                                                                 |
+|----------------------------|---------------------------------------------------------------------------------|
+| Scenario Name           | Protecting users' personal data                                                 |
+| Quality attributes      | Security, privacy                                                               |
+| App status and context | A student is providing personal information (name, email, and exchange program details) while filling out a form within the app. |
+| Changes in the context  | The system needs to ensure that the data is securely stored and encrypted.       |
+| System reaction         | The app ensures the encryption of sensitive data and requests authorization to store the information according to applicable privacy policies. |
 
-| Element                | Description    |
-| ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+
+| Element                | Description                                                                 |
+|------------------------|-----------------------------------------------------------------------------|
+| Scenario Name          | Handling user errors during input                                           |
+| Quality attributes     | Usability, error recovery                                                    |
+| App status and context| The user enters incorrect or incomplete data into a form.                   |
+| Changes in the context | The user submits the form but encounters validation errors.                 |
+| System reaction        | The app highlights the errors, provides clear messages on what needs correction, and allows the user to correct and resubmit the form. |
 
 ### Carlos QS Scenarios
 
