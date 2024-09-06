@@ -372,19 +372,19 @@ based on the collected information.
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name| Low Phone Storage when Uploading a University Review |
-|Quality attributes| Performance, Scalability, Resilience |
-|App status and context| A large number of reviews and university rankings are being submitted simultaneously by multiple users |
-|Changes in the context| The server is receiving a high volume of data due to the number of users uploading reviews and ratings at the same time |
-|System reaction| The system automatically scales resources to handle the increased load. If the server becomes overwhelmed, the app queues submissions and provides feedback to users with a message: “Your review is being processed and will be uploaded shortly,” ensuring a smooth experience without crashes or slowdowns |
+|Scenario Name| High Server Load during Peak Application Times|
+|Quality attributes| Scalability, Performance, Availability|
+|App status and context| Many students are accessing the app simultaneously to submit their exchange applications or check their deadlines|
+|Changes in the context| The server experiences a significant increase in traffic during peak hours, resulting in potential delays in loading pages or syncing tasks|
+|System reaction| The app dynamically scales its server capacity to handle the increased load. If the load exceeds capacity, the app provides a message: “The server is experiencing high traffic. Please try again shortly.” It offers basic offline functionality, like viewing already downloaded content, while minimizing disruptions|
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name| Data Privacy during User Registration |
-|Quality attributes| Security, Privacy, Usability |
-|App status and context| A new student is registering for the app and entering personal information, such as their full name, email, and student ID |
-|Changes in the context| The student is concerned about the security of their personal data and wants to know how the app will protect it |
-|System reaction| The app implements end-to-end encryption for data transmission and storage. It provides the student with clear privacy policies, explaining how data is used and secured. The app requires strong passwords and offers two-factor authentication (2FA) to ensure the security of the student’s account |
+|Scenario Name| App Usage in Offline Mode|
+|Quality attributes| Availability, Connectivity, Usability|
+|App status and context| The student is traveling abroad and has limited access to internet connectivity while trying to review their exchange program tasks|
+|Changes in the context| The internet connection is unavailable, but the student still needs to view their calendar and tasks|
+|System reaction| The app offers offline functionality, allowing the student to access previously loaded tasks and deadlines. Any changes made while offline are queued and automatically synced once the connection is restored, without interrupting the user experience|
 
 ### German QS Scenarios
 
