@@ -224,19 +224,19 @@ based on the collected information.
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona|Student interesed in doing an exchange.|
+|Need|He doesn´t know which universities he could do an exchange.|
+|Interaction|He opens the app and goes to the universities list.|
+|Execution context|The student´s phone is connected to internet and the app is working correctly.|
+|Expected outcome|The app show the complete list of universities in which the student can do the exchange.|
 
 | Element           | Description |
 | ----------------- | ----------- |
-|Persona||
-|Need||
-|Interaction||
-|Execution context||
-|Expected outcome||
+|Persona|Engineer student that decided to do an exchange in france.|
+|Need|The student doesn't know in which france universities can do the better exchange possible for his major.|
+|Interaction|He opens the app and goes to the universities list, then filter by the country and the major.|
+|Execution context|The student´s phone is connected to internet and the app is working correctly.|
+|Expected outcome|The app show the complete list of universities of france in which the engineer student can do the exchange.|
 
 ### Carlos FS Scenarios:
 
