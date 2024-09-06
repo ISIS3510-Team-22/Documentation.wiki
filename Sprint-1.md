@@ -364,9 +364,9 @@ based on the collected information.
 | ---------------------- | -------------- |
 |Scenario Name| Exchange programs search|
 |Quality attributes| Performance, responsiveness|
-|App status and context| The user is logged into the app, looking for exchagen programs. They enter the search criteria and expect quick and accurate results.|
+|App status and context| The user is logged into the app, looking for exchange programs. They enter the search criteria and expect quick and accurate results.|
 |Changes in the context| The user applies a filter to the search.|
-|System reaction| The app processes the search criteria and filters and displays quicly the results.|
+|System reaction| The app processes the search criteria and filters and displays quickly the results.|
 
 ### Alan QS Scenarios
 
@@ -390,19 +390,19 @@ based on the collected information.
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Load events from cache |
+|Quality attributes| Usability, Efficiency |
+|App status and context| The user is logged into the app, looking for coming up events. The internet connection is not the best |
+|Changes in the context| The user enters the events submenu withing the app. |
+|System reaction| The app loads the events from local cache to give the required information faster. |
 
 | Element                | Description    |
 | ---------------------- | -------------- |
-|Scenario Name||
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario Name| Handling chat connection timeout events |
+|Quality attributes| Usability |
+|App status and context| Internet connection is intermitent |
+|Changes in the context| The user tries to open the AI chat |
+|System reaction| Not available message is thrown, along with an option to contact support |
 
 ### Camilo QS Scenarios
 
