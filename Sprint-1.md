@@ -429,3 +429,31 @@ Please click on the thumbnail to go to the video.
 [<img src=https://github.com/user-attachments/assets/27858547-f671-4e6a-973a-ef1841caa078 width=700>](https://youtu.be/feC1xg3mHf4)
 
 # 11. Collaboration
+In general terms, a Kanban board was created using the Github Projects tool from the "Documentation" repository to track the progress and status of each task that needed to be done during every Micro Sprint. Specifically, at the start of each week of the Sprint, the team held a meeting where all the diferent task where distributed between each member or subgroup. The corresponding issues were then created on the Kanban board by the member in charge and once a task was finished, the issue was closed. All the tasks were distributed equally so that each member had the same percentage of contribution during the sprint. The contributions of each team member are shown below:
+
+### Carlos contributions
+
+* 2 Functional Scenarios (FS)
+* 2 Quality Scenarios (QS)
+* Helped with the Analytics Persona
+* Helped with 2 Persona Profiles
+* Interview
+* 1 Journey Map
+* 2 PAS list
+* 1 Empathy Map
+* Participated in the creation of the prototype and the corresponding video
+* Participated in the brainstorming processes held
+* Participoated in the decision process and the establishment of the proposed solution
+* Helped to create the VD Map
+* Participated in the Ethics video
+
+### German contributions
+
+
+### Santiago contributions
+
+### Alan contributions
+
+### Sebastian contributions
+
+### Camilo contributions
