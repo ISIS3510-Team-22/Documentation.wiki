@@ -11,9 +11,18 @@ The app will be sold to the universities, and charged $5 per user on a monthly b
 ## Value Proposal:
 
 Navigate, connect, and handle paperwork with ease.
-1. User needs
-2. Pain points (intensity
-and frequency)
+1. User needs: The user needs help when navigating the process of realizing an international exchage with the university and all of the elements this encompasses: country selection, documentation, visa process, travel process, familiarization, activities, grade handling and safe return.
+2. Pain points: (intensity and frequency, scale to 5)
+|Pain point | Intensity | Frecuency|
+|-----------|-----------|----------|
+|Dificulty when choosing a destination|||
+|Anxiety with uploading the documents and following the limit dates|||
+|Confusion when doing the visa process|||
+|Nervousness when travelling|||
+|Uncertainty in an unfamilair country|||
+|Boredom in a new place|||
+|Anxiety when validating grades|||
+
 3. Alternatives
 4. How reachable is the
 customer? 
