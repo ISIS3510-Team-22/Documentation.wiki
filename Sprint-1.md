@@ -459,6 +459,7 @@ In general terms, a Kanban board was created using the Github Projects tool from
 * Participated in the brainstorming processes held
 * Participated in the decision process and the establishment of the proposed solution
 * Helped to create the VD Map
+* Participated in the BQ
 * Participated in the Ethics video
 
 ### German contributions
@@ -511,6 +512,7 @@ In general terms, a Kanban board was created using the Github Projects tool from
 * Participated in the decision process and the establishment of the proposed solution
 * Helped to create the Context Canvas
 * Participated in the Ethics video
+* Participated in the BQ
 * Participated in the process of choosing and development of business questions
 
 ### Sebastian contributions
@@ -527,6 +529,7 @@ In general terms, a Kanban board was created using the Github Projects tool from
 * Participated in the brainstorming processes held
 * Participated in the decision process and the establishment of the proposed solution
 * Helped to create the Context Canvas
+* Participated in the BQ
 * Participated in the Ethics video
 
 ### Camilo contributions
