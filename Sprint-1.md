@@ -16,7 +16,7 @@ Navigate, connect, and handle paperwork with ease.
 * Social Connection: Students seek ways to connect with others who are either applying for or already on an exchange, allowing them to share experiences and offer support.
 * Task Management: They need to track important tasks and deadlines related to their application, from document submissions to visa appointments, without missing any crucial steps.
 * Personalized Guidance: Many students require help with understanding the specific procedures for their destination country, including cultural adjustments and academic expectations.
-2. Pain points: (intensity and frequency)
+2. Pain points(intensity and frequency):
 * Scattered Information (High Intensity, Frequent): Students often struggle to gather all the necessary information for their exchange, as it’s scattered across various websites, emails, and documents. This leads to confusion and missed deadlines.
 * Lack of Support Network (High Intensity, Occasional): Many students feel isolated during their exchange process, both before and after arriving in a new country. They lack a clear way to connect with others going through similar experiences.
 * Missing Deadlines (High Intensity, Frequent): Tracking important deadlines is a major pain point, as students can easily miss document submission dates or visa appointments without a structured system in place.
