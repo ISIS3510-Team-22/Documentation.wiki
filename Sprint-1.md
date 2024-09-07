@@ -20,7 +20,7 @@ The app will be sold to the universities, and charged $5 per user on a monthly b
 * Lack of Support Network (High Intensity, Occasional): Many students feel isolated during their exchange process, both before and after arriving in a new country. They lack a clear way to connect with others going through similar experiences.
 * Missing Deadlines (High Intensity, Frequent): Tracking important deadlines is a major pain point, as students can easily miss document submission dates or visa appointments without a structured system in place.
 * Cultural and Academic Adaptation (Medium Intensity, Occasional): Understanding the cultural and academic norms of their host country is often challenging, leading to anxiety and uncertainty about their ability to succeed abroad.
-3. Alternatives
+3. Alternatives:
 * University Exchange Office: Students can visit the exchange office in person or contact staff via email for guidance. However, this is time-consuming and can lead to delays in getting specific answers.
 * Manual Task Tracking (Calendars): Some students create their own task lists or use calendar apps to track deadlines, but this lacks integration with official exchange information and is prone to errors.
 * Online Forums and Social Media: Students may turn to online forums or social media groups to seek advice from peers. While useful, these platforms are not specifically tailored to exchange-related needs and can provide inconsistent information.
