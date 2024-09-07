@@ -10,7 +10,6 @@ The app will be sold to the universities, and charged $5 per user on a monthly b
 
 ## Value Proposal:
 
-Navigate, connect, and handle paperwork with ease.
 1. User needs: 
 * Centralized Information: Students need a platform where they can easily find all the information required for their exchange programs, including deadlines, tasks, university reviews, and visa requirements.
 * Social Connection: Students seek ways to connect with others who are either applying for or already on an exchange, allowing them to share experiences and offer support.
