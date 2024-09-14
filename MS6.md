@@ -46,9 +46,7 @@ This palette was chosen to improve readability of texts, focusing as well on usi
 
 The images to use will be mostly provided by the university, as for the icons, those would be used for each of the categories and obtained from open source and non-licensed websites such as iconfinder, flaticon, and more. Some of the icons to use are the following:
 
-||||
-|:---:|:---:|:---:|
-| <div style="background-color:white; padding:10px;"><img src="https://github.com/user-attachments/assets/9f4cc441-25f4-4d24-8412-c5c2b051cda0" width="40"></div> | <div style="background-color:white; padding:10px;"><img src="https://github.com/user-attachments/assets/5564d7ce-952b-4f89-8128-e281eb47b128" width="40"></div> | <div style="background-color:white; padding:10px;"><img src="https://github.com/user-attachments/assets/8c542e2a-6c8e-4e1d-93fd-e43dfe9edd11" width="40"></div> |
+<img src=https://github.com/user-attachments/assets/dbdfe22f-ae14-4f7c-b0ef-a13b5a3013a0 width=900>
 
 
 
