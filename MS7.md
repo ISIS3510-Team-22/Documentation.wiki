@@ -27,11 +27,23 @@
 ### Smart features:
 - AI chat recomendations
 - Most popular places sugestions
-- Calendar reminders
+- Documents based on country chosen
+- Rankings
+
+This features help me generate value in two main ways, first is personalization with the AI chat recomendations and the documents based on country, taking  into acocunt the user preferences and choices the results shown in the appa are accomodated to the user. The second way to generate value is through help with decision making and reducing stress, this is done with the ranking ¿s and most popular places, by gathering the data and showing the top results to the user they may have an easier time choosing and less information overwhelm.
 
 ### CAS features:
 - Chat suggestions based on location
+
+This feature generates value for the client since it deletes the friction of knowing the people who went to the same university and asking for their contact information. It reduces the stress and anxiety of the user by giving them the chat suggestion of the people that could possibly help them based on the country they are in.
+
 - AI chat prompt suggestions based on location
+
+This feature generates value for the client since it deletes the friction of having the client search for information by themselves, instead by taking the location and time into account the AI chat gives the user prompts they may like to ask, making the process easier and faster.
+
+- Calendar reminders
+
+This features taking into account the country and applications the client has to fill, reminds the user the limit dates of various events by knowing the real date. This helps the user aleviate their stress and takes a load of responsability from them, making the exchange process easier.
 
 # Aspects of UI/UX
 
