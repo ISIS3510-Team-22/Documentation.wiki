@@ -22,6 +22,17 @@
 * Word of Mouth: As students are part of close-knit academic communities, word-of-mouth recommendations, both in person and online, can drive adoption.
 * Events and Webinars: Hosting informational webinars and virtual events about the exchange process can also provide a platform to introduce the app to students.
 
+## Complementation of Value Proposition
+
+### Smart features:
+- AI chat recomendations
+- Most popular places sugestions
+- Calendar reminders
+
+### CAS features:
+- Chat suggestions based on location
+- AI chat prompt suggestions based on location
+
 # Aspects of UI/UX
 
 ## Color palette and its rationale
