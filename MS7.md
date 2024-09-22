@@ -101,8 +101,7 @@ The navigational patterns to use are the following, considering how the user wil
 
 <img width="360" alt="Exchanges view" src="https://github.com/user-attachments/assets/4f23706c-a03c-4ede-a18d-ee929d98c081">
 <img width="360" alt="Universities info" src="https://github.com/user-attachments/assets/762c5ec0-7814-4d7e-bb40-29c69d673e84">
-
-
-
-
+<img width="360" alt="Universities rankings" src="https://github.com/user-attachments/assets/f2e96d1b-78fe-4961-9af2-14a9b546e784">
+<img width="360" alt="Universitiy score and comments" src="https://github.com/user-attachments/assets/fd91d17e-832f-41b4-960e-4ec49d5125d7">
+<img width="360" alt="Add new score and comment to a university" src="https://github.com/user-attachments/assets/e33192ca-ebf8-47e5-bc17-baa7ee87c685">
 
