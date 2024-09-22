@@ -88,5 +88,12 @@ The navigational patterns to use are the following, considering how the user wil
 
 <img width="360" alt="Login screen@2x" src="https://github.com/user-attachments/assets/855af98e-5198-4a7b-a45b-7ef59c0f737c">
 <img width="360" alt="Main screen" src="https://github.com/user-attachments/assets/a9d7c791-1ee8-4893-a5ca-6090d9c384c2">
+<img width="360" alt="Chat" src="https://github.com/user-attachments/assets/d8192e50-8c12-4d3a-a976-94a9814cf0f0">
+<img width="360" alt="Submenu 3" src="https://github.com/user-attachments/assets/27a2197a-ce9b-43ca-beab-d9299532ee17">
+<img width="360" alt="AI helper (1)" src="https://github.com/user-attachments/assets/77514953-fa40-4f8a-8853-5abc0e14e6ff">
+<img width="360" alt="Chat (1)" src="https://github.com/user-attachments/assets/a4cfdb9b-eabb-4475-8867-c303ddd462b2">
+<img width="360" alt="Main dates" src="https://github.com/user-attachments/assets/94259663-fd44-4995-b9c4-1beb1ddd4f95">
 
+
+<img width="360" alt="Profile (1)" src="https://github.com/user-attachments/assets/767cf2d1-dc20-4cf3-bd2d-ea8667b37e0c">
 
