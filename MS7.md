@@ -99,5 +99,10 @@ The navigational patterns to use are the following, considering how the user wil
 <img width="360" alt="Options" src="https://github.com/user-attachments/assets/7e0cc9f6-26a0-4d58-a0ee-b880243e8431">
 <img width="360" alt="Hamburger menu" src="https://github.com/user-attachments/assets/980db398-a5d8-408b-9d91-4634f07c800d">
 
+<img width="360 alt="Exchanges view" "src="https://github.com/user-attachments/assets/4f23706c-a03c-4ede-a18d-ee929d98c081">
+<img width="360" alt="Universities info" src="https://github.com/user-attachments/assets/762c5ec0-7814-4d7e-bb40-29c69d673e84">
+
+
+
 
 
