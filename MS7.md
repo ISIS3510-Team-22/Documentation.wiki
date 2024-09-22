@@ -83,3 +83,10 @@ The navigational patterns to use are the following, considering how the user wil
 * Stack navigation for the options menu found within the app
 * Hierarchical navigation for accessing the subscreens present in the app
 * Bottom drawer for changing from the main views available in the app
+
+# Mockups
+
+<img width="360" alt="Login screen@2x" src="https://github.com/user-attachments/assets/855af98e-5198-4a7b-a45b-7ef59c0f737c">
+<img width="360" alt="Main screen" src="https://github.com/user-attachments/assets/a9d7c791-1ee8-4893-a5ca-6090d9c384c2">
+
+
