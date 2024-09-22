@@ -96,4 +96,8 @@ The navigational patterns to use are the following, considering how the user wil
 
 
 <img width="360" alt="Profile (1)" src="https://github.com/user-attachments/assets/767cf2d1-dc20-4cf3-bd2d-ea8667b37e0c">
+<img width="360" alt="Options" src="https://github.com/user-attachments/assets/7e0cc9f6-26a0-4d58-a0ee-b880243e8431">
+<img width="360" alt="Hamburger menu" src="https://github.com/user-attachments/assets/980db398-a5d8-408b-9d91-4634f07c800d">
+
+
 
