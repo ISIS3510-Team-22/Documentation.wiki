@@ -1,6 +1,6 @@
 # 1.Business Questions to be implemented
 
-## Type 2:
+### Type 2:
 Which sections of the app do users spend most of the time on?
 
 ## Type 3:
