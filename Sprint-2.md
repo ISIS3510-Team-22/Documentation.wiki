@@ -14,8 +14,11 @@ How many comments are left per university on the app?
 # 3. Architectural design
 
 ### Design patterns to implement
-    MVVM
-    Singleton : We decided to have only 1 database to gather and unify the data and info for both platforms, so we get riod of posible inconsistences on the information shown on any of the platforms.
+**MVVM:** As recommended by google, the app will have the presence of view models to manage the flow of information from the UI and the Model. Thus 
+reducing the responsibility that each class has to take care of.
+
+**Singleton:** Since there is only 1 database to gather and unify the data and info for both platforms, so we get riod of posible inconsistences on the 
+information shown on any of the platforms.
 
 
 
