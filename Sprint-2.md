@@ -22,6 +22,8 @@ Which are the main countries exchange students visit?
 - Data centralization : All data processing and storage occur on the server, ensuring consistency and making it easier to manage data security, backups, and version control.
 - Cross platform support : The server can interact with multiple platforms (iOS, Android, web) by providing a common API, making it easier to develop and maintain multiple versions of the mobile app, which is particularly useful since we will develop the app using cross platform languages.
 
+![Arquitectura](https://github.com/user-attachments/assets/561891cd-addd-4192-97c8-1917527e50e1)
+
 ### Design tactics
 
 ### Design patterns to implement
