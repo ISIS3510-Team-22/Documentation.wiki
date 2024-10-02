@@ -46,3 +46,9 @@ This view will take care of securing the user's information and adding the possi
 
 ### Information
 This view will provide general information to adapt to a new environment. 
+
+
+# Ethics video
+
+[Click here to get the video](https://github.com/user-attachments/assets/9d49f659-c9b6-46bc-8bef-edb7a7450bf1)
+
