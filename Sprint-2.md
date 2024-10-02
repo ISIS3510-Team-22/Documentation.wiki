@@ -6,6 +6,9 @@ Which sections of the app do users spend most of the time on?
 ### Type 3:
 How many comments are left per university on the app?
 
+### Type 5 (*): 
+Which are the main countries exchange students visit?
+
 # 2. Analytics Pipeline
 
 
