@@ -35,6 +35,8 @@ information shown on any of the platforms.
 
 **Dependency injection** : This pattern gives us some advantages when developing, for example it improves maintainability, improves code reusability, testability and reduces coupling.
 
+**Factory pattern** : This pattern provides a clean way to convert raw data (from Firestore) into well-formed objects, making it easier to handle future changes in the object structure or data validation.
+
 # 4. List of implemented Features
 
 ### Chat
