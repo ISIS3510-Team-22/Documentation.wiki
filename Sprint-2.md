@@ -26,7 +26,13 @@ information shown on any of the platforms.
 
 
 # 4. List of implemented Features
-Chat
 
-Authentication
+### Chat
+This view will show a chat with other exchange students, sorting it by who is closer to the user's location
 
+### Authentication
+This view will take care of securing the user's information and adding the possibility to access the session from any platform and device
+
+
+### Information
+This view will provide general information to adapt to a new environment. 
