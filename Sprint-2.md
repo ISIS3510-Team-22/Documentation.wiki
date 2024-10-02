@@ -18,9 +18,10 @@ Which are the main countries exchange students visit?
 
 ### Architecture Style
 **Client-Server**: We decided to immplement this architectural style due to some of the pros it gives us, they are:
-+Scalability : Thinking about the deployment servers can be scaled independently of the client. As user demand grows, you can add more resources to the server without affecting the client-side applications.
-+Data centralization : All data processing and storage occur on the server, ensuring consistency and making it easier to manage data security, backups, and version control.
-+Cross platform support : The server can interact with multiple platforms (iOS, Android, web) by providing a common API, making it easier to develop and maintain multiple versions of the mobile app, which is particularly useful since we will develop the app using cross platform languages.
+*Scalability : Thinking about the deployment servers can be scaled independently of the client. As user demand grows, you can add more resources to the server without affecting the client-side applications.
+*Data centralization : All data processing and storage occur on the server, ensuring consistency and making it easier to manage data security, backups, and version control.
+*Cross platform support : The server can interact with multiple platforms (iOS, Android, web) by providing a common API, making it easier to develop and maintain multiple versions of the mobile app, which is particularly useful since we will develop the app using cross platform languages.
+
 ### Design tactics
 
 ### Design patterns to implement
