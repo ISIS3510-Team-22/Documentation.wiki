@@ -9,6 +9,8 @@ How many comments are left per university on the app?
 ### Type 5 (*): 
 Which are the main countries exchange students visit?
 
+How often do users access the information databases and guides provided?
+
 # 2. Analytics Pipeline
 
 
