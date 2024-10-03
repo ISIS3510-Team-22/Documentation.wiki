@@ -14,6 +14,8 @@ How often do users access the information databases and guides provided?
 # 2. Analytics Pipeline
 
 
+<img src=https://github.com/user-attachments/assets/c0f083cb-20cb-4549-8e24-c97cb8b7bc23 width=700>
+
 
 
 # 3. Architectural design
