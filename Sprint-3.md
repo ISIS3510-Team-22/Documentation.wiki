@@ -25,6 +25,8 @@ This new functionality allows the user to view his profile information and profi
 Type 1: During which hours do users most frequently use the chat feature concurrently?
 This question allows us to analyze the concurrency of the app, and if needed so it allows us to identify the moments of the day where we should scale the server so the app doesn't have any performance issues.
 
+According to analytics its 3pm.
+
 
 
 # 4. Multi-Threading
