@@ -5,7 +5,8 @@
 ### Profile: 
 This new functionality allows the user to view his profile information and profile picture
 
-### News
+### News:
+This new functionality lets our users access some updates on information regarding news our users may be interested.
 
 
 # 2. Eventual Connectivity
@@ -34,6 +35,7 @@ According to analytics its 3pm.
 
 # 5. Local Storage 
 
+For local Storage strategies, user preferences were implemented. Specifically, in the Kotlin app SharedPreferences where added too the Information tab on the app to store the order in which the different sections are displayed, which change its order depending on the number of times our user clicks on it. With this strategy the order is being kept between sessions.
 
 # 6. Caching
 Caching is implemented in the chat in complement with eventual connectivity. When there is internet connection, the information about the chats and the users is saved in the cache directory. If connection is lost or the app is opened without connection, the information is loaded from the cache directory. As soon as connection is restored, the information is saved back to firebase and the cache is being updated again.
