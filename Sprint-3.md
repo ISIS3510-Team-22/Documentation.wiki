@@ -36,7 +36,9 @@ This question allows us to analyze the concurrency of the app, and if needed so 
 
 According to analytics its 3pm.
 
-
+### Carlos:
+Type ** (2 + 4): Which news category is the most read across our users from the News tab?
+Getting insights from this BQ we can decide which news category should be updated more frequently and which should have more news available.
 
 # 4. Multi-Threading
 
