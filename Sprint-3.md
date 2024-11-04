@@ -18,6 +18,14 @@ This new functionality lets our users access some updates on information regardi
 - Update information changed offline
 - Allow funtionalities to work within limits (cannot recieve messages while offline)
 
+###Information: 
+- Notification of working offline
+- Load information saved in chache online
+- Reconnect to information online as soon as connection is restored
+
+###News: 
+- Notification of working offline
+- Reconnect to information online as soon as connection is restored
 
 
 # 3. New BD Questions
