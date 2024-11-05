@@ -2,6 +2,8 @@
 
 ### AI bot
 
+This new functionality works by using a chatgpt wrapper and then connecting to the app, allowing the users to make custom requests about the application process, and which places of interest to visit while abroad.
+
 ### Profile: 
 This new functionality allows the user to view his profile information and profile picture
 
@@ -16,7 +18,7 @@ This new functionality lets our users access some updates on information regardi
 - Load information saved in chache online
 - Reconnect to information online as soon as connection is restored
 - Update information changed offline
-- Allow funtionalities to work within limits (cannot recieve messages while offline)
+- Allow functionalities to work within limits (cannot receieve messages while offline)
 
 ### Information: 
 - Notification of working offline
@@ -27,6 +29,13 @@ This new functionality lets our users access some updates on information regardi
 - Notification of working offline
 - Reconnect to information online as soon as connection is restored
 
+### AI Chat:
+- Allow functionalities to work within limits (Messages are sent while offline and then responded once connection is back)
+
+### Login and Sign up:
+- Notification of working offline
+- Cannot access this features while offline
+- Save profile information once logged in
 
 # 3. New BD Questions
 
@@ -40,6 +49,10 @@ According to analytics its 3pm.
 Type ** (2 + 4): Which news category is the most read across our users from the News tab?
 Getting insights from this BQ we can decide which news category should be updated more frequently and which should have more news available.
 
+### Germán:
+Type 1: What is the distribution of Android devices where our app is installed?
+This question provides information about the fragmentation of the devices that are being used and allows to concentrate on specific device characteristics to optimize for
+
 # 4. Multi-Threading
 
 
@@ -52,3 +65,6 @@ Caching is implemented in the chat in complement with eventual connectivity. Whe
 
 
 # Ethics video
+
+https://github.com/user-attachments/assets/46636e00-0d90-4aaa-aba1-85d1091a1855
+
