@@ -56,6 +56,9 @@ This question provides information about the fragmentation of the devices that a
 ### Camilo:
 Type 2: Which are the most viewed sections of information feature?
 
+### Sebastián:
+Type 1: What is the avarage response time for the caht AI? This question provides information of the model performance on every session. That later can be used for analyze if upgrade the model
+
 # 4. Multi-Threading
 
 
