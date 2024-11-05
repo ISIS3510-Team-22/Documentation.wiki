@@ -63,6 +63,9 @@ Type 2: Which are the most viewed sections of information feature?
 ### Sebastián:
 Type 1: What is the avarage response time for the caht AI? This question provides information of the model performance on every session. That later can be used for analyze if upgrade the model
 
+### Alan:
+Type 3: Has app usage increased with the introduction of the editable profile feature? This question focuses on the value added by the profile edit feature, showing if it contributes to retaining active users. If the feature has led to increased engagement, this insight can justify similar enhancements, encouraging user retention by giving users greater control over their experience.
+
 # 4. Multi-Threading
 
 We implemented multithreading in multiple parts of the code using the function viewModelScope.launch, this function allows for the creation of a courroutine that starts a new thread without blocking the main one. That way multiple process can happen at the same time. one example can be getMessages:
