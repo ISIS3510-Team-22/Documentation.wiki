@@ -65,6 +65,9 @@ Type 1: What is the avarage response time for the caht AI? This question provide
 
 # 4. Multi-Threading
 
+We implemented multithreading in multiple parts of the code using the function viewModelScope.launch, this function allows for the creation of a courroutine that starts a new thread without blocking the main one. That way multiple process can happen at the same time. one example can be getMessages:
+![image](https://github.com/user-attachments/assets/d74a3e3f-ed2b-4ce1-b120-eb2d0991ca0a)
+This function constantly looks and shows the messages, it has to be on a separate thread so processes like sending a new message can also be done while seeing the previous messages. 
 
 # 5. Local Storage 
 
