@@ -53,12 +53,15 @@ Getting insights from this BQ we can decide which news category should be update
 Type 1: What is the distribution of Android devices where our app is installed?
 This question provides information about the fragmentation of the devices that are being used and allows to concentrate on specific device characteristics to optimize for
 
+### Camilo:
+Type 2: Which are the most viewed sections of information feature?
+
 # 4. Multi-Threading
 
 
 # 5. Local Storage 
 
-For local Storage strategies, user preferences were implemented. Specifically, in the Kotlin app SharedPreferences where added too the Information tab on the app to store the order in which the different sections are displayed, which change its order depending on the number of times our user clicks on it. With this strategy the order is being kept between sessions.
+For local Storage strategies, user preferences were implemented. Specifically, in the Kotlin and Flutter app SharedPreferences where added too the Information tab on the app to store the order in which the different sections are displayed, which change its order depending on the number of times our user clicks on it. With this strategy the order is being kept between sessions.
 
 # 6. Caching
 Caching is implemented in the chat in complement with eventual connectivity. When there is internet connection, the information about the chats and the users is saved in the cache directory. If connection is lost or the app is opened without connection, the information is loaded from the cache directory. As soon as connection is restored, the information is saved back to firebase and the cache is being updated again.
