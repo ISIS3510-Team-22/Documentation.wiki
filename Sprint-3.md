@@ -25,6 +25,10 @@ This new functionality lets our users access some updates on information regardi
 - Load information saved in chache online
 - Reconnect to information online as soon as connection is restored
 
+### Profile:
+- Saved data on local cache
+- Upload of data as soon as connection is back
+
 ### News: 
 - Notification of working offline
 - Reconnect to information online as soon as connection is restored
