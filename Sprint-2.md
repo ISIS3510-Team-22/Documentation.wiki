@@ -1,5 +1,9 @@
 # 1.Business Questions to be implemented
 
+### Type 1:
+Which is the OS distributions of the users of the app?
+
+
 ### Type 2:
 Which sections of the app do users spend most of the time on?
 
