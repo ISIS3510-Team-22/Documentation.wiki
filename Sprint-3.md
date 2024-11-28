@@ -70,7 +70,16 @@ Type 3: Has app usage increased with the introduction of the editable profile fe
 
 We implemented multithreading in multiple parts of the code using the function viewModelScope.launch, this function allows for the creation of a courroutine that starts a new thread without blocking the main one. That way multiple process can happen at the same time. one example can be getMessages:
 ![image](https://github.com/user-attachments/assets/d74a3e3f-ed2b-4ce1-b120-eb2d0991ca0a)
-This function constantly looks and shows the messages, it has to be on a separate thread so processes like sending a new message can also be done while seeing the previous messages. 
+This function constantly looks and shows the messages, it has to be on a separate thread so processes like sending a new message can also be done while seeing the previous messages.
+
+In the Flutter application, we frequently use Future and await to manage various functionalities in the app. For instance, we utilize **Future** functions to handle the eventual sending of messages in the app's chat feature. Below is a snippet of the corresponding code:
+
+![image](https://github.com/user-attachments/assets/32205bad-07e7-40b6-ae9f-aa24b1adef10)
+
+Additionally, we use **await** in processes that require device location permissions. This ensures the app waits until the user grants the necessary permissions, preventing the app from freezing or being blocked. Here is an example of this implementation:
+
+![image](https://github.com/user-attachments/assets/def565bd-534a-4b51-a993-a034cea85205)
+
 
 # 5. Local Storage 
 
