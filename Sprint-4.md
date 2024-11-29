@@ -10,26 +10,39 @@
 
 #### Scenario:
 In order to test the performance of our app we followed this scenario:
-1. Open the app
-2. Sign in
-3. Open the information screen and open a subview
-4. Open the contact list
-5. Select a chat
-6. Send a message
-7. Open the news screen and scroll
-8. Open the AI chat bot
-9. Send a message
-10. Get a response
+1. Open the app (10s)
+2. Sign in (15s)
+3. Open the information screen and open a subview (26s)
+4. Open the contact list (33s)
+5. Select a chat (36s)
+6. Send a message (40s)
+7. Open the news screen and scroll (46s)
+8. Open the AI chat bot (50s)
+9. Send a message (55s)
+10. Get a response (57s)
 
-
+#### CPU Usage and Display:
 ![image](https://github.com/user-attachments/assets/22ea8e32-6bf2-49e9-a602-407fd70253db)
 
+In this profiler setting we can analyze two things. Let's start with the CPU usage, observing the graph we can see an okay CPU usage that is around 50%. In the first few actions From opening to viewing the information screen, we see the least usage. Then from the contacto list to sending a usage is the meduim CPU performance. Finally from the news to the end of the scenario we see the most usage. This is probably due to the amount of internet connection used and the rendering of images, especially the webview in the news.
+
+Watching the display, we can see there are few janky frames and moslty belong to the action of opening the app for the first time and for loading screens that use an animation. Other than that the app has good display performance.
+
+#### Threads:
 ![image](https://github.com/user-attachments/assets/1c748573-ca71-4c96-bfaa-9a987453df29)
+
+When analyzing multithreading components, we can see a very high usage of this, in total we used 136 threads. First let's take a look at the two main threads, the main thread and the rendering thread. We can see a very high usage of both but alse we see a variety of tasks and a quick switch between these. This means that no action occupies the main threads for to long and no blocks were caused.
 
 ![image](https://github.com/user-attachments/assets/d80b81fd-7407-4b99-a9a2-3cdc574b52b9)
 
+Now let's take a look at one of our main async threads, the FirestoreWorker. This thread is what allows us to fetch data from our firestore DB and update this data in an asynchronous way without blocking the main thread or the app. As we can see this thred is frecuently used as most of our information is stored in Firestore and is fetching or updating constantly.
+
+#### CPU Cores:
 ![image](https://github.com/user-attachments/assets/b308fedc-c170-4130-aca8-ccc72ff0254a)
 
+Analyzing the CPU cores we can see that work is being distributed between the cores, although this distribution is unequal most likely to our event driven threads. However this distribution of work also helps performace since no core is saturated.
+
+#### Process Memory RSS
 ![image](https://github.com/user-attachments/assets/bad268a8-14a8-45f6-bde6-5402b8ddc992)
 
 
