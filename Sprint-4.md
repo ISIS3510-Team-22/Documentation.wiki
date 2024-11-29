@@ -38,7 +38,23 @@ Type 2: Which comments per university are the most popular ones?
 
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 
+Sprint 2:
+- Chat
+- Contact list
+- Log in
+- Sign up
+- Log out
+- Information
 
+Sprint 3:
+- Profile information
+- AI chatbot
+- News
+
+Sprint 4:
+- University information
+- Camera for profile
+- Comments
 
 
 
