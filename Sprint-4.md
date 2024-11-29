@@ -25,13 +25,20 @@
 ### Santiago: Comments
 The new functionality is about making comments for universities in the information screen. This functionality includes seeing comments for the universities in the detailed view, adding likes to posted comments and creating new comments with text and rating in a different view. The eventual connectivity strategy is network falling back to cache and when there is no internet, it lets the user know and the functions of adding likes and comments are disabled.
 
+
+### Germán: Camera view
+This new functionality consists on being able to open the use the phone's camera sensor in order to capture a profile picture within the app. The eventual connectivity strategy is network falling back to cache, to be able to store the profile picture locally when possible. As for the access to the camera view, it is network only, since it is not possible to upload a profile picture unless having an stable connection. 
+
+
 ## Multithreading: Santiago
 Multithreading is applied in the CommentViewModel for the function of fetching the comments. This is due to the fact that the information is brought from firebase so it uses viewModelScope.launch to create a new thread so it doesn´t block the main one in case there is an error while loading information or if it takes too long.
 
 ![image](https://github.com/user-attachments/assets/83ecffac-ef40-4ea2-b542-4349cd54815a)
 
 
-## Local Storage
+## Local Storage: Germán
+Applied to the storage of the profile picture on device. This by using SharedPreferences and storing the image locally for future use. This way, whenever there is no connection it'll be possible to view the saved picture and profile information.
+![image](https://github.com/user-attachments/assets/e0663f29-9ff5-4a7a-9cdb-8807bff64562)
 
 ## Caching
 
@@ -40,6 +47,8 @@ Multithreading is applied in the CommentViewModel for the function of fetching t
 ### Santiago:
 Type 2: Which comments per university are the most popular ones?
 
+### Germán
+Type 1/3: How many times per week does a user change their profile picture?
 
 # 5. Summary
 
@@ -67,5 +76,8 @@ Sprint 4:
 
 
 # Ethics video
+
+https://github.com/user-attachments/assets/6303add9-6269-4c32-be21-bd70b60bfd1b
+
 
 
