@@ -45,6 +45,8 @@ Analyzing the CPU cores we can see that work is being distributed between the co
 #### Process Memory RSS
 ![image](https://github.com/user-attachments/assets/bad268a8-14a8-45f6-bde6-5402b8ddc992)
 
+When taking a look into our memory usage we can see a stable usage over time, which suggests that there are no memory leaks present in the scenario. Focusing in our allocated memory we can also see a high consistency, which reflect good allocation for tasks. Checking the file mappings we can see that we have usage for shared resources and operations. Finally the swapped memory is 16MB which means only a small portion is being offloaded to a slower storage for backgorund tasks.
+
 
 ### Changes Made
 
