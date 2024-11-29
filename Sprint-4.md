@@ -8,6 +8,20 @@
 ## Kotlin:
 ### First Analysis
 
+#### Scenario:
+In order to test the performance of our app we followed this scenario:
+1. Open the app
+2. Sign in
+3. Open the information screen and open a subview
+4. Open the contact list
+5. Select a chat
+6. Send a message
+7. Open the news screen and scroll
+8. Open the AI chat bot
+9. Send a message
+10. Get a response
+
+
 ![image](https://github.com/user-attachments/assets/22ea8e32-6bf2-49e9-a602-407fd70253db)
 
 ![image](https://github.com/user-attachments/assets/1c748573-ca71-4c96-bfaa-9a987453df29)
