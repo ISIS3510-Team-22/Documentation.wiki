@@ -5,12 +5,19 @@
 
 # 2. Micro optimizactions
 
-## First Analysis
+## Kotlin:
+### First Analysis
 
-## Changes Made
+### Changes Made
 
-## Final Analysis
+### Final Analysis
 
+## Flutter:
+### First Analysis
+
+### Changes Made
+
+### Final Analysis
 
 
 # 3. New Features with eventual connectivity
