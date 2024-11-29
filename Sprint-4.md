@@ -8,6 +8,17 @@
 ## Kotlin:
 ### First Analysis
 
+![image](https://github.com/user-attachments/assets/22ea8e32-6bf2-49e9-a602-407fd70253db)
+
+![image](https://github.com/user-attachments/assets/1c748573-ca71-4c96-bfaa-9a987453df29)
+
+![image](https://github.com/user-attachments/assets/d80b81fd-7407-4b99-a9a2-3cdc574b52b9)
+
+![image](https://github.com/user-attachments/assets/b308fedc-c170-4130-aca8-ccc72ff0254a)
+
+![image](https://github.com/user-attachments/assets/bad268a8-14a8-45f6-bde6-5402b8ddc992)
+
+
 ### Changes Made
 
 ### Final Analysis
