@@ -1,6 +1,6 @@
 # 1.Value proposition
 
-
+The value proposition we propose is through ads. Specifically this ads will be targeted geographically since we have the user locations and they will be distributed all over the world. After analizing the most frecuent locations or cities students spend their time in, we can make alianzes with companies nearby so we can show specialized ads in the app and with the chatbot specialized recomendations. In addition there is a one payment to get rid of the ads.
 
 
 # 2. Micro optimizactions
