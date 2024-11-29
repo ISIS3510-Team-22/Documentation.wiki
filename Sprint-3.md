@@ -64,7 +64,7 @@ Type 2: Which are the most viewed sections of information feature?
 Type 1: What is the avarage response time for the caht AI? This question provides information of the model performance on every session. That later can be used for analyze if upgrade the model
 
 ### Alan:
-Type 3: Has app usage increased with the introduction of the editable profile feature? This question focuses on the value added by the profile edit feature, showing if it contributes to retaining active users. If the feature has led to increased engagement, this insight can justify similar enhancements, encouraging user retention by giving users greater control over their experience.
+Type 3: What percentage of users interact with chat features during offline sessions after implementing caching? This question evaluates the impact of a key feature designed to enhance user experience in low-connectivity scenarios.
 
 # 4. Multi-Threading
 
