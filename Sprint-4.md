@@ -63,19 +63,21 @@ And this is the APKs after the micro-optimization:
 ### Final Analysis
 #### CPU usage:
 ![image](https://github.com/user-attachments/assets/3658f9bf-c7e6-4d0f-a03c-392f5c6d1fe4)
- We seee that after the micro-optimizations we are getting practically no Janky frames
+ We see that after the micro-optimizations we are getting practically no Janky frames
 
 #### Threads:
 ![image](https://github.com/user-attachments/assets/5f8e788d-5972-452d-8212-2a61c4c44a6e)
-We see there are more Threads running, whics comes from the optimizations to use more Coroutines and other performance strategies
+We see there are more Threads running, which comes from the optimizations to use more Coroutines and other performance strategies. As for the FireStoreWorker thread, one of our main async threads, is being called less times thanks to local storage and cache strategies implemented.
+![image](https://github.com/user-attachments/assets/9de6bd50-caff-484f-b282-fa4a48366262)
+
 
 #### CPU Cores:
 ![image](https://github.com/user-attachments/assets/b34dfec4-6b9e-4b07-a247-9f7ecdf9b1ff)
-
+Analyzing the CPU cores we can see that work is being distributed between the cores and it is now being distributed more equally throughout cores
 
 #### Process Memory (RSS)
 ![image](https://github.com/user-attachments/assets/95f4d2b6-eca8-4ab7-9ce1-395c6c6599e2)
-
+As for process memory we can see that it slighlty decreased, comparing it to the graph before the micro-optimizations.
 
 ## Flutter:
 ### First Analysis
