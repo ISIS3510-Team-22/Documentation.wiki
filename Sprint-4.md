@@ -52,7 +52,9 @@ When taking a look into our memory usage we can see a stable usage over time, wh
 
 We went through each file for our screens and made sure there was not any unnecesarry comments or unused functions, variables, etc. in order to try to reduce the apk size. The size reduction was not amazing, but we could compress it a bit:
 This is the APKs size before:
+
 ![image](https://github.com/user-attachments/assets/629fb2d3-22c8-4e7b-975e-aa1980633fc0)
+
 And this is the APKs after the micro-optimization:
 ![image](https://github.com/user-attachments/assets/8f674196-92c3-4768-8bbc-d4d962ec576d)
 
