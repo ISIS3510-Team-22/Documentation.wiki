@@ -80,7 +80,12 @@ Multithreading is applied in the CommentViewModel for the function of fetching t
 Applied to the storage of the profile picture on device. This by using SharedPreferences and storing the image locally for future use. This way, whenever there is no connection it'll be possible to view the saved picture and profile information.
 ![image](https://github.com/user-attachments/assets/e0663f29-9ff5-4a7a-9cdb-8807bff64562)
 
-## Caching
+## Local Storage: Carlos
+Shared preferences where applied to let the user know which university was the last visited on the University details screen (the one where the comments are displayed). The SharedPreferences we previously had was extended to support this new functionality, as seen in the following picture:
+![image](https://github.com/user-attachments/assets/42331a71-afd6-4410-9f62-441e30de68e6)
+Multi-Threading was also applied by using Coroutines as seen here:
+![image](https://github.com/user-attachments/assets/148f6a8b-91b5-4171-b91e-cc460f9da435)
+
 
 # 4. New BD Questions
 
