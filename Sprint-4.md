@@ -61,6 +61,19 @@ And this is the APKs after the micro-optimization:
 
 
 ### Final Analysis
+#### CPU usage:
+![image](https://github.com/user-attachments/assets/2fa93ed9-9435-41a3-86ac-fd7b3bae997e)
+
+#### Threads:
+![image](https://github.com/user-attachments/assets/5f8e788d-5972-452d-8212-2a61c4c44a6e)
+
+#### CPU Cores:
+![image](https://github.com/user-attachments/assets/b34dfec4-6b9e-4b07-a247-9f7ecdf9b1ff)
+
+
+#### Process Memory (RSS)
+![image](https://github.com/user-attachments/assets/95f4d2b6-eca8-4ab7-9ce1-395c6c6599e2)
+
 
 ## Flutter:
 ### First Analysis
