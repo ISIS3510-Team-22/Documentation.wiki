@@ -62,10 +62,12 @@ And this is the APKs after the micro-optimization:
 
 ### Final Analysis
 #### CPU usage:
-![image](https://github.com/user-attachments/assets/2fa93ed9-9435-41a3-86ac-fd7b3bae997e)
+![image](https://github.com/user-attachments/assets/3658f9bf-c7e6-4d0f-a03c-392f5c6d1fe4)
+ We seee that after the micro-optimizations we are getting practically no Janky frames
 
 #### Threads:
 ![image](https://github.com/user-attachments/assets/5f8e788d-5972-452d-8212-2a61c4c44a6e)
+We see there are more Threads running, whics comes from the optimizations to use more Coroutines and other performance strategies
 
 #### CPU Cores:
 ![image](https://github.com/user-attachments/assets/b34dfec4-6b9e-4b07-a247-9f7ecdf9b1ff)
