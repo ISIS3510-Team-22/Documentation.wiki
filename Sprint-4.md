@@ -97,6 +97,8 @@ The new functionality is about making comments for universities in the informati
 ### Germán: Camera view
 This new functionality consists on being able to open the use the phone's camera sensor in order to capture a profile picture within the app. The eventual connectivity strategy is network falling back to cache, to be able to store the profile picture locally when possible. As for the access to the camera view, it is network only, since it is not possible to upload a profile picture unless having an stable connection. 
 
+### Camilo: Universities Information
+This new view shows detailed information about each university on the database. This view displays the name of the university, the country, the city and the number of students the university have, also shows an image of the campus. On this view we can also see the reviews that the students leave about each university with a rating and a comment about what the students think about this university.
 
 ## Multithreading: Santiago
 Multithreading is applied in the CommentViewModel for the function of fetching the comments. This is due to the fact that the information is brought from firebase so it uses viewModelScope.launch to create a new thread so it doesn´t block the main one in case there is an error while loading information or if it takes too long.
@@ -113,6 +115,15 @@ Shared preferences where applied to let the user know which university was the l
 ![image](https://github.com/user-attachments/assets/42331a71-afd6-4410-9f62-441e30de68e6)
 Multi-Threading was also applied by using Coroutines as seen here:
 ![image](https://github.com/user-attachments/assets/148f6a8b-91b5-4171-b91e-cc460f9da435)
+
+
+# Multithreading: Camilo
+Multithreading is applied on the view of the lists of universities, where you can filter by name the displayed list of universities. When you filter the universities by its name, the query you give to the search bar is sending to the database, so the developers can see what are the most searched universities on this feature. The way this is done is through multithreading since is done using futures, so everything is asynchronically to the main thread, avoiding bugs on the UI.
+![image](https://github.com/user-attachments/assets/f305ee6b-d372-4594-a8c3-39f8b4797346)
+
+Also we use futures on the eventual connectivity checking for the connectivity of the device for this view asynchronically.
+
+![image](https://github.com/user-attachments/assets/09629fcb-935e-483c-9c63-b2fa878a8223)
 
 
 # 4. New BD Questions
