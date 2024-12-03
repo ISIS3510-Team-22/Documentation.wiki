@@ -103,6 +103,9 @@ This new functionality is about being able to open the use the phone's camera in
 ### Camilo: Universities Information
 This new view shows detailed information about each university on the database. This view displays the name of the university, the country, the city and the number of students the university have, also shows an image of the campus. On this view we can also see the reviews that the students leave about each university with a rating and a comment about what the students think about this university.
 
+###Sebastian: Add an university review
+This new functionality allows the user to rate their experience in the different universities, for that they will fill a form with a rate number in scale from 0 to 5 and add a comment about the university. The eventual connectivity strategy is network falling back to cache, this allow to upload the review to the database when the connection com back and this avoid the lost of the review due to connection problems.
+
 ## Multithreading: Santiago
 Multithreading is applied in the CommentViewModel for the function of fetching the comments. This is due to the fact that the information is brought from firebase so it uses viewModelScope.launch to create a new thread so it doesn´t block the main one in case there is an error while loading information or if it takes too long.
 
@@ -120,13 +123,18 @@ Multi-Threading was also applied by using Coroutines as seen here:
 ![image](https://github.com/user-attachments/assets/148f6a8b-91b5-4171-b91e-cc460f9da435)
 
 
-# Multithreading: Camilo
+## Multithreading: Camilo
 Multithreading is applied on the view of the lists of universities, where you can filter by name the displayed list of universities. When you filter the universities by its name, the query you give to the search bar is sended to the database, so the developers can see what are the most searched universities on this feature. The way this is done is through multithreading since is done using futures, so everything is asynchronically to the main thread, avoiding bugs on the UI.
 ![image](https://github.com/user-attachments/assets/f305ee6b-d372-4594-a8c3-39f8b4797346)
 
 Also we use futures for connectivity checking on this view so we can check the connectivity of the device asynchronically.
 
 ![image](https://github.com/user-attachments/assets/09629fcb-935e-483c-9c63-b2fa878a8223)
+
+## Local storage: Sebastian
+We use Local storage with hive at the moment when the user lost the internet connection and was writing a review this will be stored and when the connection come back this will be upload.
+
+![image](https://github.com/user-attachments/assets/a3f02732-9eef-4034-b5a4-e8ec7bf44b9f)
 
 
 # 4. New BD Questions
@@ -145,6 +153,9 @@ Type 3: What are the most searched universities on the search bar of the univers
 
 ### Alan:
 Type 3: What percentage of users utilize the camera option compared to the gallery for profile photo updates?
+
+### Sebastian:
+Type 1: What percentage of review submission attempts fail due to connection issues or technical errors?
 
 # 5. Summary
 
@@ -179,6 +190,3 @@ https://github.com/user-attachments/assets/6303add9-6269-4c32-be21-bd70b60bfd1b
 # Bonus Video
 
 https://github.com/user-attachments/assets/26293509-c4ef-4bb7-a2c3-e83a963c17cc
-
-
-
