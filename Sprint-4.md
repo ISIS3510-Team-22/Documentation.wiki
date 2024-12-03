@@ -127,7 +127,7 @@ Type 1/3: How many times per week does a user change their profile picture?
 Type 4: How many comments are left per university on the app?
 
 ### Camilo:
-Type 2: Which are the most viewed universities on the app?
+Type 3: What are the most searched universities on the search bar of the universities info view?
 
 # 5. Summary
 
