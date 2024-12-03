@@ -56,7 +56,8 @@ This is the APKs size before:
 ![image](https://github.com/user-attachments/assets/629fb2d3-22c8-4e7b-975e-aa1980633fc0)
 
 And this is the APKs after the micro-optimization:
-![image](https://github.com/user-attachments/assets/8f674196-92c3-4768-8bbc-d4d962ec576d)
+![image](https://github.com/user-attachments/assets/b3ae2312-6d10-4f71-a7dd-d0b1fa9a2096)
+
 
 
 
