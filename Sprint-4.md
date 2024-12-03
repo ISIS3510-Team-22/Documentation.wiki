@@ -126,6 +126,9 @@ Type 1/3: How many times per week does a user change their profile picture?
 ### Carlos:
 Type 4: How many comments are left per university on the app?
 
+### Camilo:
+Type 2: Which are the most viewed universities on the app?
+
 # 5. Summary
 
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
