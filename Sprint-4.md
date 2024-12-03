@@ -103,6 +103,9 @@ This new functionality is about being able to open the use the phone's camera in
 ### Camilo: Universities Information
 This new view shows detailed information about each university on the database. This view displays the name of the university, the country, the city and the number of students the university have, also shows an image of the campus. On this view we can also see the reviews that the students leave about each university with a rating and a comment about what the students think about this university.
 
+### Sebastian: Add an university review
+This new functionality allows the user to rate their experience in the different universities, for that they will fill a form with a rate number in scale from 0 to 5 and add a comment about the university. The eventual connectivity strategy is network falling back to cache, this allow to upload the review to the database when the connection com back and this avoid the lost of the review due to connection problems.
+
 ## Multithreading: Santiago
 Multithreading is applied in the CommentViewModel for the function of fetching the comments. This is due to the fact that the information is brought from firebase so it uses viewModelScope.launch to create a new thread so it doesn´t block the main one in case there is an error while loading information or if it takes too long.
 
