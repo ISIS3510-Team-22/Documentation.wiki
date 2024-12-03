@@ -118,10 +118,10 @@ Multi-Threading was also applied by using Coroutines as seen here:
 
 
 # Multithreading: Camilo
-Multithreading is applied on the view of the lists of universities, where you can filter by name the displayed list of universities. When you filter the universities by its name, the query you give to the search bar is sending to the database, so the developers can see what are the most searched universities on this feature. The way this is done is through multithreading since is done using futures, so everything is asynchronically to the main thread, avoiding bugs on the UI.
+Multithreading is applied on the view of the lists of universities, where you can filter by name the displayed list of universities. When you filter the universities by its name, the query you give to the search bar is sended to the database, so the developers can see what are the most searched universities on this feature. The way this is done is through multithreading since is done using futures, so everything is asynchronically to the main thread, avoiding bugs on the UI.
 ![image](https://github.com/user-attachments/assets/f305ee6b-d372-4594-a8c3-39f8b4797346)
 
-Also we use futures on the eventual connectivity checking for the connectivity of the device for this view asynchronically.
+Also we use futures for connectivity checking on this view so we can check the connectivity of the device asynchronically.
 
 ![image](https://github.com/user-attachments/assets/09629fcb-935e-483c-9c63-b2fa878a8223)
 
