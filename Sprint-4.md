@@ -97,6 +97,9 @@ The new functionality is about making comments for universities in the informati
 ### Germán: Camera view
 This new functionality consists on being able to open the use the phone's camera sensor in order to capture a profile picture within the app. The eventual connectivity strategy is network falling back to cache, to be able to store the profile picture locally when possible. As for the access to the camera view, it is network only, since it is not possible to upload a profile picture unless having an stable connection. 
 
+### Alan: Camera option - Cache
+This new functionality is about being able to open the use the phone's camera in order to capture a profile picture within the app. The eventual connectivity strategy is network falling back to cache, to be able to store the profile picture locally when possible. As for the access to the camera view, it works without or with connection, but the image will only get updated once the user has network connection. When there is no internet connection it will remain in cache until the connection is back
+
 ### Camilo: Universities Information
 This new view shows detailed information about each university on the database. This view displays the name of the university, the country, the city and the number of students the university have, also shows an image of the campus. On this view we can also see the reviews that the students leave about each university with a rating and a comment about what the students think about this university.
 
@@ -139,6 +142,9 @@ Type 4: How many comments are left per university on the app?
 
 ### Camilo:
 Type 3: What are the most searched universities on the search bar of the universities info view?
+
+### Alan:
+Type 3: What percentage of users utilize the camera option compared to the gallery for profile photo updates?
 
 # 5. Summary
 
